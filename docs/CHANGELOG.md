@@ -14,6 +14,15 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-11-28
+
+**Added**
+- *CLI coverage:* a roadmap item to move song composition off ElevenLabs `music_v1`, which
+  ElevenLabs removes on 2027-01-31, and an open question about dropping `--dir` from the OpenCode
+  profile (OpenCode 2.3.2 no longer has it; its PONG run parses). The profiles themselves are
+  unchanged: every other flag is still present on Claude Code 2.1.332, Codex 0.172.0, Gemini CLI
+  0.71.1, Antigravity 1.5.19, Kimi 2.4.1 and Grok Build 1.0.92 (weekly upstream check).
+
 ## Unreleased — 2026-11-27
 
 **Changed**
