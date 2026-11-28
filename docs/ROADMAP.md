@@ -232,6 +232,13 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
       `gemini-3.8-flash-lite-tts` (<https://ai.google.dev/gemini-api/docs/changelog>, 2026-09-18 and
       2026-10-06). Also update `.env.example`, `docs/ARCHITECTURE.md` and the `image-prompt-craft`
       engine notes. Done when one real image call and one real speech call succeed on the new defaults
+- [ ] Move the song composition off ElevenLabs `music_v1` before it is removed on 2027-01-31
+      (`eleven_text_to_sound_v2` follows on 2027-03-01; the code does not use it). `core/audio/__init__.py`
+      defaults to `music_v1` whenever a plan has `sections`, and `recipes/song-generator/prompt.md`
+      and its `briefs/` write `sections` plans. Switch the prompt and briefs to the v2 `chunks` shape
+      and default `ELEVENLABS_MUSIC_MODEL` to `music_v2_5`, after reading the v2.5 composition-plan
+      docs for what `chunks` takes (<https://elevenlabs.io/docs/overview/models#deprecated-models>).
+      Done when one real song-generator run on the new default produces an mp3
 - [ ] Python 3.10 reached end of life on 2026-10-01 (<https://devguide.python.org/versions/>). Raise
       the floor to 3.11 in `AGENTS.md`, the docs, CI and the Cronsole edition's interpreter notes.
       Done when CI runs 3.11 and newer only and the tests pass

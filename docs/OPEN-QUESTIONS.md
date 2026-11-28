@@ -5,7 +5,18 @@ in `- Answer:`; the next run applies it and moves the entry under **Answered**.
 
 ## Open
 
-Nothing open.
+### Drop `--dir {workdir}` from the OpenCode profile now that 2.x removed it?
+
+- Asked: 2026-11-28 by ai-recipes-cli-upstream
+- Context: the OpenCode installed here is v2.3.2 (the `opencode-ai` npm `latest` is still 1.19.6), and
+  `python scripts/check_clis.py opencode` reports `--dir` missing from `opencode run --help`. A PONG
+  prompt run on 2.3.2 without `--dir` (`run --auto --format json -f .prompt.md -- ...`) printed JSONL
+  whose `type: text` event carried `part.text: "PONG"`, the shape the profile already parses. The
+  runner starts every CLI with `cwd=workdir` (`core/engines/cli.py`), so `--dir` is redundant and
+  removing it should work on 1.x and 2.x alike, but I could not run 1.x here to prove that half.
+  You said stay on 1.x (2026-11-03), so I changed nothing. Recommendation: drop `--dir` after one
+  PONG run on 1.19.6.
+- Answer:
 
 ## Answered
 
