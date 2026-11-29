@@ -16,6 +16,9 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
 
 ## Unreleased — 2026-11-28
 
+**Changed**
+- The run-flow diagram is re-pinned: the Viewer node's `build_viewer.py` range now covers the build stamp written into the demo's `index.html`.
+
 **Added**
 - *CLI coverage:* a roadmap item to move song composition off ElevenLabs `music_v1`, which
   ElevenLabs removes on 2027-01-31, and an open question about dropping `--dir` from the OpenCode
