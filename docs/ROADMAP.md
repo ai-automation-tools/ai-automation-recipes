@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/stage-public_since_2026--10--14-2ea44f?style=for-the-badge" alt="Stage: public since 2026-10-14">
   <img src="https://img.shields.io/badge/claude-48_of_48-8B5CF6?style=for-the-badge" alt="Claude: 48 of 48">
-  <img src="https://img.shields.io/badge/other_CLIs-8_of_288-F59E0B?style=for-the-badge" alt="Other CLIs: 8 of 288">
+  <img src="https://img.shields.io/badge/other_CLIs-14_of_288-F59E0B?style=for-the-badge" alt="Other CLIs: 14 of 288">
   <a href="README.md"><img src="https://img.shields.io/badge/↩-docs_home-6B7280?style=for-the-badge" alt="Back to docs"></a>
 </p>
 
@@ -151,7 +151,7 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 
 - [x] **Claude** (`claude`): every recipe, through the private fleet — done 2026-10-26
 - [ ] **Codex** (`codex`): `short-story` ran for real on 2026-10-14 (2,835 words in 4 minutes).
-      `funny-ai-content` (2.4 min) and `agent-toolkit` (5.9 min) passed on 0.166.0 on 2026-11-04. On 0.167.0 (2026-11-09) one recipe per tools class failed until the profile was fixed: Windows needs `windows.sandbox` set or every shell command fails, and the user's own `config.toml` was leaking in. With 0.12.6's profile `app-idea-card` (`web`, 2.5 min), `news-digest` (`fetch`, 3.0 min) and `pr-review` (`bash`, report mode) pass. Next: the rest of the column
+      `funny-ai-content` (2.4 min) and `agent-toolkit` (5.9 min) passed on 0.166.0 on 2026-11-04. On 0.167.0 (2026-11-09) one recipe per tools class failed until the profile was fixed: Windows needs `windows.sandbox` set or every shell command fails, and the user's own `config.toml` was leaking in. With 0.12.6's profile `app-idea-card` (`web`, 2.5 min), `news-digest` (`fetch`, 3.0 min) and `pr-review` (`bash`, report mode) pass. On 0.172.0 (2026-12-02) `app-prototype` (3.5 min), `browser-extension` (4.5), `finance-app-prototype` (3.4), `iam-prototype` (3.5), `browser-game` (3.3) and `mobile-game` (3.3) all pass via `cli_sweep.py`. Next: `pc-game-concept` onward
 - [ ] **OpenCode** (`opencode`): answers a smoke prompt (1.19.3, 2026-10-17). Next: `short-story`,
       then one recipe per tools class, then the rest
 - [ ] **Kimi Code** (`kimi`): answers a smoke prompt (0.18.0, 2026-10-17). Same order as OpenCode
@@ -175,12 +175,12 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 | Recipe | Tools | Claude | Codex | OpenCode | Kimi | Grok | Gemini | agy |
 |:---|:---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 | [app-idea-card](../recipes/app-idea-card/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [app-prototype](../recipes/app-prototype/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [browser-extension](../recipes/browser-extension/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [finance-app-prototype](../recipes/finance-app-prototype/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [iam-prototype](../recipes/iam-prototype/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [browser-game](../recipes/browser-game/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [mobile-game](../recipes/mobile-game/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [app-prototype](../recipes/app-prototype/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [browser-extension](../recipes/browser-extension/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [finance-app-prototype](../recipes/finance-app-prototype/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [iam-prototype](../recipes/iam-prototype/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [browser-game](../recipes/browser-game/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [mobile-game](../recipes/mobile-game/README.md) | web | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [pc-game-concept](../recipes/pc-game-concept/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [3d-print-design](../recipes/3d-print-design/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [short-story](../recipes/short-story/README.md) | files | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ✅ | ✅ |

@@ -14,6 +14,13 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-02
+
+**Changed**
+- *CLI coverage:* six more `web` recipes pass on Codex 0.172.0 (`app-prototype`, `browser-extension`,
+  `finance-app-prototype`, `iam-prototype`, `browser-game`, `mobile-game`); the Codex matrix column
+  is 12 of 48 (0.12.11).
+
 ## Unreleased — 2026-11-28
 
 **Added**
