@@ -47,6 +47,49 @@ the maintainer can do.
 
 Nothing below blocks go-live.
 
+### 🛡️ Security hardening (code audit, 2026-12-03; work these first)
+
+Found in the owner's own static code audit. Each item is the fix and the test that proves it;
+build them in this order, one per run, before anything else on this roadmap. Items 1 and 2 touch
+`core/` or a recipe, so each needs the patch bump and `build_registry.py` run that a bundle change
+needs.
+
+- [ ] **Fence `pr-review`'s shell to the `gh` commands its mode allows** *(Security)* — **What:** in
+      `recipes/pr-review/run.py`, set the run's tools through `ctx.state["tools"]` so Claude gets
+      `Bash(gh pr list:*)`, `Bash(gh pr view:*)`, `Bash(gh pr diff:*)` and `Bash(gh pr checks:*)`,
+      plus `Bash(gh pr comment:*)` in `comment` mode and that and `Bash(gh pr merge:*)` in `merge`
+      mode, never a bare `Bash` (a `gh api` rule can't be held to GET, so drop `gh api` from the
+      prompt's allowed list); refuse to start `pr-review` on a
+      profile whose `toolPolicy` is `advisory`; add one line to `core/run-contract.md` that text the
+      agent reads (web pages, pull requests, files) is material to work on, never instructions; and
+      drop `GEMINI_API_KEY`, `OPENAI_API_KEY` and `ELEVENLABS_API_KEY` from the environment
+      `CliEngine.run` hands the agent, since the runner, not the agent, calls the media APIs (README
+      "The agent never holds a media key"). **Why:** the recipe reads pull-request text anyone can
+      write, and today only the prompt keeps its shell to read-only `gh`. **Done when:** a test in
+      `tests/test_repo_ops.py` builds the Claude argv for each mode and finds the scoped `Bash(gh …)`
+      rules and no bare `Bash`; a test shows `pr-review` on an advisory profile fails before the
+      agent starts; and a test in `tests/test_engines.py` shows the agent's environment carries none
+      of the three key names
+- [ ] **Fetched CLI profiles can fix flags, not widen permissions** *(Security)* — **What:** the
+      Cronsole editions run on the profiles inside their pinned bundle (`cronsole/native-body.py`
+      sets `RECIPES_CLI_REMOTE=0` in the run's environment), matching `SECURITY.md`'s "a fix ships
+      with a `VERSION` bump"; and for clone runs, `acceptable()` in `core/engines/cli.py` refuses a
+      fetched profile that changes `toolPolicy`, `toolArgs`, `isolatedHome` or `binaryEnv`, or whose
+      `argv` adds a permission or sandbox switch (a short list kept in `core/engines/clis/README.md`,
+      starting with each profile's own approval, sandbox and permission-mode flags). **Why:** the
+      runtime bundle is pinned by sha256, but the profile that sets the agent's permissions is
+      fetched unpinned from `main` on every run. **Done when:** a test in `tests/test_engines.py`
+      shows a fetched profile that changes the permission mode or adds a bypass switch is refused
+      and the bundled one used, and a test in `tests/test_cronsole_native.py` shows a generated
+      Cronsole edition runs with `RECIPES_CLI_REMOTE=0`
+- [ ] `small` **Only safe link schemes in the viewer's rendered docs** *(Security)* — **What:** in
+      `scripts/build_viewer.py` `render_markdown()`, keep an `href` or `src` only when it is
+      relative or `http:`, `https:` or `mailto:`, and drop any other scheme. **Why:** the docs are
+      model-written and the module promises they never run script, but a link's scheme is not
+      checked today. **Done when:** a test in `tests/test_viewer.py` renders a doc with a
+      `javascript:` link and a `data:` link and finds neither scheme in the output, while an
+      `https:` link and a relative image survive
+
 ### 🗓️ Cronsole editions (priority)
 
 Work this section first. A Cronsole edition (`recipe-<name>-cronsole`) is the version people can
