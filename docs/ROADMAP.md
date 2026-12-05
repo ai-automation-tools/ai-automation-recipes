@@ -24,11 +24,12 @@ reason follows on the line). `small` marks an item a check verifies; `🔒 Needs
 the maintainer can do.
 
 > [!NOTE]
-> **Where we are, 2026-11-18.** 48 recipes in seven groups, each proven on Claude in the
+> **Where we are, 2026-12-05.** 48 recipes in seven groups, each proven on Claude in the
 > maintainer's private fleet. All four Cronsole edition batches finished on 2026-11-10 and the
-> catalog is live at `/registry/`, so what's left in that section is two follow-up decisions and the
-> demo's consent and build stamp. Then portability: each recipe has
-> to work on every agent CLI with a profile, not just Claude. After that, better and more recipes.
+> catalog is live at `/registry/`; two follow-up decisions are left in that section. First in line
+> are the three security-hardening items from the 2026-12-03 code audit. Then portability: Codex is
+> at 12 of 48 recipes and the other CLIs have one or none, so each recipe still has to work on every
+> agent CLI with a profile. After that, better and more recipes.
 
 ## 🔨 Phase 1: Port the fleet (done 2026-10-14)
 
