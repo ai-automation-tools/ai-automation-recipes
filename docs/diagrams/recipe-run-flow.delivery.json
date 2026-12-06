@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "d115f2e5-8105-4864-838a-8b6277e07796",
+  "receiptId": "a6794cd9-e463-4425-859a-2de81558ad29",
   "status": "current",
   "command": "deliver",
   "type": "workflow",
   "input": "docs/diagrams/recipe-run-flow.json",
   "output": "docs/diagrams/recipe-run-flow.html",
   "specification": {
-    "sha256": "c1d45ceffe6c2bc34a20dff32da25445194afe7c08df952cff82583a01b2b12b",
+    "sha256": "1903a2dfc69dce2535aaf800d0bbb4db88429b4858740e5e5ee9b239a9ba852c",
     "bytes": 10685
   },
   "artifact": {
-    "sha256": "977952173af84565c1bf3af05ddb0b1e48d1d9e0185d054b78809229ea54da5e",
+    "sha256": "c4e078251a35b24911c588ef22d3e72c17c187bb8bc6e17cc52f324b6d408c5d",
     "bytes": 843893
   }
 }
