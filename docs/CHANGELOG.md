@@ -14,6 +14,11 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-05
+
+**Changed**
+- *Docs:* the run diagram's Viewer node cites the new line range of `build()` in `scripts/build_viewer.py`, which now stamps the demo page with the checkout's short sha.
+
 ## Unreleased — 2026-12-02
 
 **Changed**

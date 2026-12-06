@@ -7,7 +7,7 @@
     "output": "docs/diagrams/recipe-run-flow.html",
     "repository": {
       "url": "https://github.com/ai-automation-tools/ai-automation-recipes.git",
-      "revision": "81e5b9eab96cc22a29e9e4e685bb3f068e8f8d0e"
+      "revision": "6f9c01ab1c72a5df7595ce01c5accd645bafea7b"
     }
   },
   "lanes": [
@@ -352,8 +352,8 @@
       "sources": [
         {
           "path": "scripts/build_viewer.py",
-          "line": 154,
-          "end_line": 185
+          "line": 168,
+          "end_line": 192
         },
         {
           "path": "cronsole/viewer-rebuild.json",
