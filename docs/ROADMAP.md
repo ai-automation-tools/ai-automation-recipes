@@ -48,6 +48,10 @@ the maintainer can do.
 
 Nothing below blocks go-live.
 
+### 📖 Docs site (Mike, 2026-12-08: take this before everything below)
+
+- [ ] **Docs site.** Move the user docs onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/` (`homepage/docs/`), per the org docs-site playbook (`org-docs/Docs/Playbooks/docs-site.md`) and the `docs-site` skill's "Move a repo's docs onto its site": convert the user guides, give the homepage a Docs link and card, delete the repo's copies and point every link at the pages, and add the *Docs site* section with its page map to `AGENTS.md`. Same repo as the homepage: one PR, no site pair. Done when `https://ai-automation-recipes.ai-automation-tools.dev/docs/` answers 200 and lists every guide, `grep` finds no link to a deleted guide in either repo, and the PR body has its `Docs site:` line.
+
 ### 🛡️ Security hardening (code audit, 2026-12-03; work these first)
 
 Found in the owner's own static code audit. Each item is the fix and the test that proves it;
@@ -137,7 +141,6 @@ changed: adding names to `NATIVE` doesn't, so the new templates pin the bundle a
       only) in the template, and say in each template's description what it needs on the machine —
       done 2026-11-10: the needs go in through `NATIVE_NEEDS`, and `pr-review` ran through Cronsole
       in `report` mode against this repo without touching the PR it reviewed
-- [ ] **Docs site.** Move the user docs onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/` (`homepage/docs/`), per the org docs-site playbook (`org-docs/Docs/Playbooks/docs-site.md`) and the `docs-site` skill's "Move a repo's docs onto its site": convert the user guides, give the homepage a Docs link and card, delete the repo's copies and point every link at the pages, and add the *Docs site* section with its page map to `AGENTS.md`. Same repo as the homepage: one PR, no site pair. Done when `https://ai-automation-recipes.ai-automation-tools.dev/docs/` answers 200 and lists every guide, `grep` finds no link to a deleted guide in either repo, and the PR body has its `Docs site:` line.
 - [ ] With every recipe in `NATIVE`, decide whether the clone edition stays a full set or shrinks
       to the editing path, and update the README quick start and `registry/README.md` to match
 - [ ] The *Agent CLI* parameter on Cronsole templates lists only CLIs whose matrix column has at
