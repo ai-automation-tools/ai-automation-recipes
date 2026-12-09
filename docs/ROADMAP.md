@@ -50,7 +50,7 @@ Nothing below blocks go-live.
 
 ### 📖 Docs site (Mike, 2026-12-08: take this before everything below)
 
-- [ ] **Docs site.** Move the user docs onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/` (`homepage/docs/`), per the org docs-site playbook (`org-docs/Docs/Playbooks/docs-site.md`) and the `docs-site` skill's "Move a repo's docs onto its site": convert the user guides, give the homepage a Docs link and card, delete the repo's copies and point every link at the pages, and add the *Docs site* section with its page map to `AGENTS.md`. Same repo as the homepage: one PR, no site pair. Done when `https://ai-automation-recipes.ai-automation-tools.dev/docs/` answers 200 and lists every guide, `grep` finds no link to a deleted guide in either repo, and the PR body has its `Docs site:` line.
+- [x] **Docs site.** Move the user docs onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/` (`homepage/docs/`), per the org docs-site playbook (`org-docs/Docs/Playbooks/docs-site.md`) and the `docs-site` skill's "Move a repo's docs onto its site": convert the user guides, give the homepage a Docs link and card, delete the repo's copies and point every link at the pages, and add the *Docs site* section with its page map to `AGENTS.md`. Same repo as the homepage: one PR, no site pair. Done when `https://ai-automation-recipes.ai-automation-tools.dev/docs/` answers 200 and lists every guide, `grep` finds no link to a deleted guide in either repo, and the PR body has its `Docs site:` line. — done 2026-12-08: `adding-a-recipe.html` and an intro page in `homepage/docs/`, homepage Docs link and card, `AGENTS.md` *Docs site*, every link repointed; live check after merge
 
 ### 🛡️ Security hardening (code audit, 2026-12-03; work these first)
 
@@ -340,6 +340,6 @@ What's left of the private fleet with nothing to port.
 
 <p align="center">
   <a href="README.md">← Docs home</a> ·
-  <a href="ADDING-A-RECIPE.md">Adding a recipe</a> ·
+  <a href="https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html">Adding a recipe</a> ·
   <a href="CHANGELOG.md">Next: Changelog →</a>
 </p>

@@ -14,6 +14,17 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-08
+
+**Changed**
+- *Docs site:* the user docs moved onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/`
+  (`homepage/docs/`). The *Adding a recipe* guide is now `adding-a-recipe.html`, its repo copy is
+  gone, and the homepage, root README, recipe index, `CONTRIBUTING.md` and the issue-template
+  contact link point at the page. `AGENTS.md` has a *Docs site* section with the page map.
+- *CLI coverage:* the OpenCode profile drops `--dir {workdir}` (the maintainer's answer to the open
+  question): OpenCode 2.x removed the flag and the runner already starts every CLI with
+  `cwd=workdir`. Bundle 0.12.12.
+
 ## Unreleased — 2026-12-05
 
 **Changed**

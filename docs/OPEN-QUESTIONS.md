@@ -5,6 +5,10 @@ in `- Answer:`; the next run applies it and moves the entry under **Answered**.
 
 ## Open
 
+_None open._
+
+## Answered
+
 ### Drop `--dir {workdir}` from the OpenCode profile now that 2.x removed it?
 
 - Asked: 2026-11-28 by ai-recipes-cli-upstream
@@ -17,8 +21,7 @@ in `- Answer:`; the next run applies it and moves the entry under **Answered**.
   You said stay on 1.x (2026-11-03), so I changed nothing. Recommendation: drop `--dir` after one
   PONG run on 1.19.6.
 - Answer: Yes (Mike, 2026-12-08): drop it.
-
-## Answered
+- Applied: 2026-12-08 by ai-recipes-roadmap (profile edited, bundle 0.12.12; not re-run on 1.19.6)
 
 ### Move the OpenCode profile to OpenCode 2, or stay on 1.x?
 

@@ -221,7 +221,7 @@ holds its source and says how it stays current.
 |:---|:---|
 | [**📚 Docs home**](docs/README.md) | The map of everything below |
 | [**🧱 Architecture**](docs/ARCHITECTURE.md) | The run loop, `artifact.json`, engines and skills |
-| [**🛠️ Adding a recipe**](docs/ADDING-A-RECIPE.md) | The four files a recipe needs and the checks before a PR |
+| [**🛠️ Adding a recipe**](https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html) | The four files a recipe needs and the checks before a PR |
 | [**🗺️ Roadmap**](docs/ROADMAP.md) | Live-test status and what's left to build |
 | [**📋 Changelog**](docs/CHANGELOG.md) | Every change, newest first |
 
