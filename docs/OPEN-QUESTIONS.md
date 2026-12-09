@@ -16,7 +16,7 @@ in `- Answer:`; the next run applies it and moves the entry under **Answered**.
   removing it should work on 1.x and 2.x alike, but I could not run 1.x here to prove that half.
   You said stay on 1.x (2026-11-03), so I changed nothing. Recommendation: drop `--dir` after one
   PONG run on 1.19.6.
-- Answer:
+- Answer: Yes (Mike, 2026-12-08): drop it.
 
 ## Answered
 
