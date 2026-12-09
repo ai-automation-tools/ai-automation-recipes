@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Adding a recipe · AI Automation Recipes docs</title>
+  <meta name="description" content="Four files in one folder, then a few commands before the pull request." />
+  <link rel="canonical" href="https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ai-automation-tools" />
+  <meta property="og:title" content="Adding a recipe · AI Automation Recipes docs" />
+  <meta property="og:description" content="Four files in one folder, then a few commands before the pull request." />
+  <meta property="og:url" content="https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#060606" />
+  <script>
+    // Pre-paint theme, shared with the homepage. Default must equal THEME_DEFAULT in docs.js.
+    (function () {
+      var t = 'dark';
+      try { var s = localStorage.getItem('ai-automation-recipes.theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {}
+      document.documentElement.classList.add(t);
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#fafafa');
+    })();
+  </script>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="src-bar">
+  <p class="src-note"><strong>Open source</strong> &middot; scheduled Claude Code automations, packaged as Cronsole templates. MIT.</p>
+  <a class="src-link" href="https://github.com/ai-automation-tools/ai-automation-recipes" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    View source
+  </a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="AI Automation Recipes homepage">
+    <img src="../favicon.svg" alt="" width="24" height="24" />
+    AI Automation Recipes
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Overview</a><a href="./" aria-current="true">Docs</a><a href="https://ai-automation-recipes-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/CHANGELOG.md">Changelog</a>
+  </nav>
+  <div class="topbar-right">
+    <div class="search" id="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search the docs</span>
+        <input type="search" id="searchInput" placeholder="Search the docs" autocomplete="off" aria-controls="searchResults" aria-describedby="searchStatus" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div class="search-results" id="searchResults" role="region" aria-label="Search results" hidden>
+        <p class="search-status" id="searchStatus" role="status"></p>
+        <ul></ul>
+      </div>
+    </div>
+    <div class="theme-sw" id="themeSw" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+      <button type="button" data-theme="dark" aria-pressed="true" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open the docs menu" aria-expanded="false" aria-controls="docsNav">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="docs">
+  <nav class="docs-nav" id="docsNav" aria-label="Docs">
+    <div class="nav-site">
+      <a href="../">Overview</a><a href="https://ai-automation-recipes-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/CHANGELOG.md">Changelog</a>
+    </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g0">Write a recipe</p>
+        <ul aria-labelledby="nav-g0">
+          <li><a href="./" data-page>Introduction</a></li>
+          <li><a href="adding-a-recipe.html" data-page aria-current="page">Adding a recipe</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g1">Project</p>
+        <ul aria-labelledby="nav-g1">
+          <li><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/ARCHITECTURE.md" class="ext">Architecture<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/recipes/README.md" class="ext">Recipe index<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/ROADMAP.md" class="ext">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/CHANGELOG.md" class="ext">Changelog<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main class="article" id="main">
+    <p class="crumb">Write a recipe</p>
+    <h1>Adding a recipe</h1>
+    <p class="lede">Four files in one folder, then a few commands before the pull request.</p>
+    <div class="prose">
+<p>A recipe is four files in <code>recipes/&lt;name&gt;/</code>. Copy <code>app-idea-card</code> and change what differs. Name it
+for what it makes, not how often it runs: <code>browser-game</code>, not <code>weekly-browser-game</code>. The schedule
+belongs to whoever imports the template. A recipe may keep its own data beside the four files when
+that data is the thing a user would edit (<code>poster/themes.md</code>, <code>news-digest/topics.json</code>); read it in
+<code>run.py</code>, never paste it into the prompt.</p>
+<h2 id="1-promptmd" tabindex="-1">1. <code>prompt.md</code></h2>
+<p>The job description the agent reads. Keep these, in roughly this order:</p>
+<ul>
+<li><code>{{RUN_CONTRACT}}</code> near the top: the headless rules every recipe shares.</li>
+<li>What this run is about: the rotation pick from <code>prepare()</code>, and <code>{{EXISTING}}</code> so the agent
+doesn&#39;t repeat itself.</li>
+<li><code>{{SKILLS}}</code> and which skills to load before which step, with the carve-outs the skill can&#39;t know.</li>
+<li><code>{{OUTPUT_FILES}}</code> and the exact format of each file.</li>
+<li>A cover section if the recipe has one: what to depict, and what is forbidden.</li>
+<li><strong>FINAL MESSAGE</strong>: the JSON keys the runner reads. Always <code>title</code>, <code>slug</code>, <code>summary</code>,
+<code>cover_prompt</code> and <code>error</code>, plus your recipe&#39;s <code>fields</code> (and <code>images</code> with an <code>ImageSpec</code>).</li>
+</ul>
+<p>Things that belong in code, not the prompt: dates, folder paths, rotation, deduplication lists,
+validation the runner can do itself.</p>
+<h2 id="2-runpy" tabindex="-1">2. <code>run.py</code></h2>
+<div class="code"><div class="code-bar"><span>python</span><button type="button" class="copy" aria-label="Copy python code">Copy</button></div><pre tabindex="0"><code>RECIPE = Recipe(
+    name=&quot;thing-maker&quot;,            # matches the folder
+    collection=&quot;things&quot;,            # output subfolder
+    version=&quot;0.1.0&quot;,
+    prompt_path=HERE / &quot;prompt.md&quot;,
+    files=(&quot;thing.md&quot;,),            # first one is the main file
+    skills=(&quot;llm-writing&quot;, &quot;humanizer&quot;, &quot;image-prompt-craft&quot;),
+    tools=(&quot;Read&quot;, &quot;Write&quot;, &quot;Edit&quot;, &quot;Glob&quot;, &quot;Grep&quot;, &quot;Skill&quot;),   # add WebSearch/WebFetch if it researches
+    fields=(&quot;genre&quot;,),              # extra required keys in the final JSON
+    cover_aspect=&quot;16:9&quot;,            # or None for no cover
+    default_model=&quot;sonnet&quot;,
+    optional_files=(&quot;notes.md&quot;,),   # published when present, never required
+    images=ImageSpec(min=1, max=4, aspects=(&quot;1:1&quot;,)),  # agent lists {file, prompt, aspect}; runner renders
+                                    # optional=True: publish text-only when no image key is set
+    requires=(&quot;speech&quot;,),           # &quot;images&quot; / &quot;speech&quot; / &quot;music&quot;: fail before the agent if no key
+    prepare=prepare,                # (ctx) -&gt; dict of {{TOKENS}}; stash per-run data in ctx.state
+    validate=validate,              # (staging, manifest[, ctx]): raise RecipeError to reject
+    after_cover=after_cover,        # (ctx, staging, manifest) -&gt; extra files that need the cover
+    finish=finish,                  # (ctx, final, manifest): runs after publishing
+)
+</code></pre></div>
+<p>Shared helpers live in <code>core/</code>: <code>core.web</code> for HTML/JS/extension checks, <code>core.food</code> for
+recipes, <code>core.digest</code> for research digests (<code>digest_recipe()</code> builds a whole link-list digest;
+<code>fetch_candidates()</code> on its own reads feeds for a briefing), <code>core.images.process</code> for
+crops/ICO/SVG, <code>core.audio</code> for speech and music, <code>core.video</code> for slideshows. Raise <code>NothingToDo</code>
+from <code>prepare()</code> when there is no work this run.</p>
+<p>Give the agent the narrowest tool list that works. No <code>Bash</code> unless the recipe can&#39;t do without it.
+Name tools the way Claude Code does; the Codex and Gemini engines treat the list as advisory, so
+the prompt&#39;s contract has to carry any rule that matters.</p>
+<h2 id="3-cronsolejson" tabindex="-1">3. <code>cronsole.json</code></h2>
+<p>A Registry v1 template. Copy an existing one and change <code>id</code> (<code>recipe-&lt;name&gt;</code>), <code>name</code>,
+<code>description</code>, <code>tags</code>, a sensible default cron (5-field, UTC) and the path in <code>commandTemplate</code>. Keep
+<code>recipesPath</code>, <code>outputDir</code>, <code>model</code> and <code>imageEngine</code> as parameters, and never add a parameter for
+an API key.</p>
+<p>Then rebuild the registry:</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>python scripts/build_registry.py
+</code></pre></div>
+<h2 id="4-readmemd" tabindex="-1">4. <code>README.md</code></h2>
+<p>Use the same shape as the others: a centered emoji title and one-line tagline, a badge row (default
+model, any key it needs, a back link to <code>../README.md</code>), a facts table (output, model, tools,
+skills), the recipe-specific flags, a sample once it has had a live run, and the run command. End
+with the footer nav row. Leave the schedule out. Then add the recipe to its group in
+<a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/recipes/README.md"><code>recipes/README.md</code></a> and to <code>CATEGORY_PACKS</code> in <code>scripts/build_registry.py</code>.</p>
+<p>Don&#39;t write an <em>Import into Cronsole</em> section. <code>build_registry.py</code> adds one above the footer nav,
+linking the recipe&#39;s templates and pack in the Cronsole gallery, and <code>--check</code> fails if it goes stale.
+Edit <code>links_block()</code> to change it, never the README. Recipe READMEs aren&#39;t in the runtime bundle,
+so changing one never needs a new <code>VERSION</code>.</p>
+<h2 id="before-you-open-a-pr" tabindex="-1">Before you open a PR</h2>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>python recipes/&lt;name&gt;/run.py --dry-run   # prompt fills, no {{ left
+python -m unittest discover -s tests
+python scripts/build_registry.py --check
+python scripts/check_public.py              # CI runs it with --history too
+</code></pre></div>
+<p>Then run it for real once and read what it made, and add its row to the roadmap&#39;s <a href="https://github.com/ai-automation-tools/ai-automation-recipes/blob/main/docs/ROADMAP.md#-cli-coverage">CLI matrix</a>
+(on every CLI it hasn&#39;t published on yet).</p>
+    </div>
+    <nav class="pager" aria-label="Previous and next page"><a class="prev" href="./"><span>Previous</span>Introduction</a></nav>
+    <p class="page-foot">Something wrong or missing on this page? <a href="https://github.com/ai-automation-tools/ai-automation-recipes/issues">Open an issue</a>.</p>
+  </main>
+
+  <aside class="toc" aria-labelledby="tocLabel">
+    <p class="nav-label" id="tocLabel">On this page</p>
+    <ul>
+          <li><a href="#1-promptmd">1. prompt.md</a></li>
+          <li><a href="#2-runpy">2. run.py</a></li>
+          <li><a href="#3-cronsolejson">3. cronsole.json</a></li>
+          <li><a href="#4-readmemd">4. README.md</a></li>
+          <li><a href="#before-you-open-a-pr">Before you open a PR</a></li>
+    </ul>
+    <a class="to-top" href="#main">Back to top</a>
+  </aside>
+</div>
+
+<footer>
+  <div class="row">
+    <span class="mono">ai-automation-recipes.ai-automation-tools.dev</span>
+    <div class="right">
+      <a href="https://ai-automation-tools.dev">More tools</a>
+      <a href="https://ai-automation-tools.dev/cookies.html">Cookies</a>
+      <a href="#" data-ail-consent="manage">Cookie settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ai-automation-tools.dev/consent.js" defer></script>
+</body>
+</html>

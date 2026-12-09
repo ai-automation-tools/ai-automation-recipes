@@ -12,7 +12,7 @@
   "prompt": "file",
   "promptFile": ".prompt.md",
   "_prompt": "The prompt goes in as an attached file; the message tells the agent to follow it.",
-  "argv": ["run", "--auto", "--format", "json", "--dir", "{workdir}", "@model", "-f", "{promptFile}", "--", "Follow the instructions in the attached file."],
+  "argv": ["run", "--auto", "--format", "json", "@model", "-f", "{promptFile}", "--", "Follow the instructions in the attached file."],
   "modelArgs": ["-m", "{model}"],
   "output": {
     "format": "jsonl",

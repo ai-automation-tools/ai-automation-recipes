@@ -117,7 +117,7 @@ outside the output folder. Both default to writing a report and touching nothing
 
 > [!NOTE]
 > "Image key" means `GEMINI_API_KEY` or `OPENAI_API_KEY`. How to add a recipe of your own is in
-> [Adding a recipe](../docs/ADDING-A-RECIPE.md).
+> [Adding a recipe](https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html).
 
 <p align="right">(<a href="#recipes-top">back to top</a>)</p>
 

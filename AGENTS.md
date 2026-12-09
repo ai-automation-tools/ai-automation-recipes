@@ -44,3 +44,22 @@ every coding agent (Claude Code, Codex, Gemini CLI, opencode). Read
   (the dry-run prompt dump is the one exception).
 - Before a PR: dry-run the recipe you touched, run the tests, `build_registry.py --check`,
   `check_public.py`.
+
+## Docs site
+
+User docs live on `https://ai-automation-recipes.ai-automation-tools.dev/docs/`, in this repo's
+`homepage/docs/` (same repo as the homepage, so one PR carries the code and the page). Project docs
+(`ARCHITECTURE`, `ROADMAP`, `CHANGELOG`, `OPEN-QUESTIONS`, `UPSTREAMS`, diagrams) and the folder
+READMEs (recipe index, per-recipe, `core/`, `registry/`) stay in the repo, and no guide is kept in both places.
+
+- **A change needs a page update when** it adds or changes how a user writes a recipe: the four
+  files, a `Recipe(...)` field or hook, the checks before a PR, or a command those steps name.
+  Refactors, tests and changes nobody can notice need none.
+- **Page map:** `adding-a-recipe.html` covers writing a recipe (`prompt.md`, `run.py`,
+  `cronsole.json`, the recipe README, the checks before a PR). `index.html` is the introduction.
+- **How:** edit the HTML by hand (the pages are the source; never re-run the converter). A new
+  `h2`/`h3` needs an `id`, `tabindex="-1"` and an outline entry. The sidebar is repeated in every
+  page, so adding, renaming or removing a page edits every page's sidebar and its neighbours' pagers.
+  `grep -c 'data-page' homepage/docs/*.html` must give the same count for each page.
+- **Links** to a guide point at the docs page, never a repo `.md`.
+- **Every PR body has a `Docs site:` line:** `same PR`, or `no change` and why.

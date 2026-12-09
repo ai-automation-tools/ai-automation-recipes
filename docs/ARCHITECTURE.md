@@ -153,5 +153,5 @@ carve-outs in the prompt ("skip the audit, the output format wins"), not edits t
 <p align="center">
   <a href="README.md">← Docs home</a> ·
   <a href="../core/README.md">Core</a> ·
-  <a href="ADDING-A-RECIPE.md">Next: Adding a recipe →</a>
+  <a href="https://ai-automation-recipes.ai-automation-tools.dev/docs/adding-a-recipe.html">Next: Adding a recipe →</a>
 </p>
