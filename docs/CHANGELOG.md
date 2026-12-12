@@ -14,6 +14,15 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-12
+
+**Changed**
+- *CLI coverage:* upstream check. Every profile's `verified` block moves to the installed CLI
+  (Claude Code 2.1.346, Codex 0.177.3, Gemini 0.73.0, OpenCode 2.5.1, Kimi 2.4.1, Grok 1.0.106,
+  Antigravity 1.5.30); `check_clis.py` found no missing flag. A PONG run parsed on Claude, Codex and
+  OpenCode 2.5.1, so the OpenCode profile now stands verified on 2.x. Kimi could not answer (its
+  sign-in grant was rejected), so its smoke note keeps 2026-10-31. Bundle 0.12.13.
+
 ## Unreleased — 2026-12-08
 
 **Changed**
