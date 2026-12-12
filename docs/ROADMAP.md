@@ -273,6 +273,24 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 
 ### ✨ Enhance
 
+- [ ] `small` Move the OpenAI cover fallback off `gpt-image-1`, which OpenAI shut down on 2026-10-23
+      (<https://developers.openai.com/api/docs/deprecations>: replacement `gpt-image-2.5-sunburst` or
+      `gpt-image-2.5-flare`; the changelog at <https://developers.openai.com/api/docs/changelog> also lists
+      `gpt-image-2.6-sunburst` and `gpt-image-2.6-flare`). `_openai` in `core/images/__init__.py` defaults
+      `OPENAI_IMAGE_MODEL` to `gpt-image-1` and asks for `1024x1024`, `1536x1024` or `1024x1536` and a
+      `b64_json` reply, and `.env.example` repeats the name. Pick the model, read the image guide for the
+      sizes and reply shape it takes, and change the default and `.env.example`. Done when one real `render(..., engine="openai")` call returns a PNG
+      on the new default (needs `OPENAI_API_KEY`, so run it where one is set)
+- [ ] `small` Stop passing Codex three `-c key=value` overrides: Codex 0.175.0 (2026-12-09) deprecated
+      `-c`/`--config` and limited it to a fixed list of legacy keys, rejecting any other key
+      (<https://github.com/openai/codex/releases/tag/rust-v0.175.0>, PR 65357). The profile passes
+      `approval_policy=never`, `sandbox_workspace_write.network_access=true` and
+      `windows.sandbox=unelevated`; all three still worked in a PONG run on 0.177.3, and `codex exec`
+      has no dedicated flag for the last two. Find what the current Codex docs name for each
+      (<https://developers.openai.com/codex/cli/reference>), such as a profile file passed with `-p` or a
+      `config.toml` under a per-run `CODEX_HOME`, and move the profile to it. Done when
+      `python scripts/check_clis.py codex` passes and a Codex recipe run on Windows still runs shell
+      commands with network access
 - [ ] Move the Gemini model defaults off models Google has retired or restricted. Image:
       `gemini-3.1-flash-image` in `core/images/__init__.py` is deprecated; the replacement is
       `gemini-nano-banana-2.1`. Speech: `gemini-2.5-flash-preview-tts` in `core/audio/__init__.py`
