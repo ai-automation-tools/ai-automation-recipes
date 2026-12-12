@@ -215,6 +215,19 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 - [ ] **Grok Build** (`grok`): flags checked against `--help` only. Needs an `XAI_API_KEY` (the
       docs' headless path) or `grok login` on the maintainer's machine, then the smoke prompt and
       the same order 🔒 Needs owner
+- [ ] **GitHub Copilot CLI** (`copilot`): a new profile, and the second CLI whose tool list can be
+      enforced: `copilot -p` takes `--allow-tool` by kind (`read`, `write`, `shell`, `url`), so
+      recipe tools can map to `allowlist` instead of `advisory`, with `--output-format json`
+      (JSONL), `--no-ask-user` and `--no-auto-update`, and it reads `.claude/skills`, so staged
+      skills need no new folder. Copilot CLI shipped 20 releases from 1.0.106 (2026-11-05) to
+      1.0.125 (2026-12-11), but the copy on the maintainer's machine is a pre-1.0 build (0.0.347). Owner
+      step: update it to 1.0.x, sign in, confirm the plan's request allowance covers recipe runs,
+      then drop this tag. Then a run drafts `copilot.json` with `scripts/new_cli.py copilot`, adds a
+      Copilot column to the matrix and a row to `docs/UPSTREAMS.md`, with the patch bump and
+      registry rebuild a new profile needs. Done when `python scripts/check_clis.py copilot`
+      passes, a PONG parses, and `short-story` publishes on it (source:
+      https://docs.github.com/en/copilot/reference/copilot-cli-reference/cli-programmatic-reference,
+      2026-12-11) 🔒 Needs owner
 
 #### Matrix
 
