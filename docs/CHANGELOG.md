@@ -21,6 +21,14 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
   maintainer until the installed pre-1.0 build is updated and signed in. `copilot -p` takes
   `--allow-tool` by kind and emits JSONL, so it would be the second CLI whose recipe tool list is
   enforced rather than advisory, and it reads `.claude/skills` (monthly roadmap refresh).
+## Unreleased — 2026-12-12
+
+**Changed**
+- *CLI coverage:* upstream check. Every profile's `verified` block moves to the installed CLI
+  (Claude Code 2.1.346, Codex 0.177.3, Gemini 0.73.0, OpenCode 2.5.1, Kimi 2.4.1, Grok 1.0.106,
+  Antigravity 1.5.30); `check_clis.py` found no missing flag. A PONG run parsed on Claude, Codex and
+  OpenCode 2.5.1, so the OpenCode profile now stands verified on 2.x. Kimi could not answer (its
+  sign-in grant was rejected), so its smoke note keeps 2026-10-31. Bundle 0.12.13.
 
 ## Unreleased — 2026-12-08
 
@@ -66,17 +74,17 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
   `~/.claude`, and recipes now run on other people's machines through the Cronsole editions
   (monthly roadmap refresh).
 
+## 0.12.10 — 2026-11-27
+
+**Changed**
+- `recipe-validator` brought level with its source, agent-skills' Core skill: the `SKILL.md` and `references/nutrition-and-quality.md` updates it had missed, plus its `evals/`. The scanner script is unchanged, so the food safety gate behaves as before. agent-skills now checks this copy weekly (`check-copies.py`). The bundle changed, so the patch bump and a rebuilt registry.
+
 ## Unreleased — 2026-11-25
 
 **Added**
 - *Cronsole editions:* the demo viewer loads `https://ai-automation-tools.dev/consent.js`, and
   `build_viewer.py` stamps `<meta name="build">` with the checkout's short git sha each time it
   copies the page, so a hosted demo shows which commit built it. The runtime bundle is unchanged.
-
-## 0.12.10 — 2026-11-27
-
-**Changed**
-- `recipe-validator` brought level with its source, agent-skills' Core skill: the `SKILL.md` and `references/nutrition-and-quality.md` updates it had missed, plus its `evals/`. The scanner script is unchanged, so the food safety gate behaves as before. agent-skills now checks this copy weekly (`check-copies.py`). The bundle changed, so the patch bump and a rebuilt registry.
 
 ## Unreleased — 2026-11-18
 
