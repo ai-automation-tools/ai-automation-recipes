@@ -1,7 +1,6 @@
 # AGENTS.md — ai-automation-recipes
 
-Public recipes for scheduled Claude Code automations, importable into Cronsole. These rules are for
-every coding agent (Claude Code, Codex, Gemini CLI, opencode). Read
+Public recipes for scheduled Claude Code automations, importable into Cronsole. Read
 `docs/ARCHITECTURE.md` before changing `core/`.
 
 - **This repo is meant to be public.** Never add personal names, domains, hostnames, home paths or
@@ -26,8 +25,7 @@ every coding agent (Claude Code, Codex, Gemini CLI, opencode). Read
   profile. Add or fix a CLI by editing a profile, then `python scripts/check_clis.py <name>`;
   `scripts/new_cli.py <binary>` drafts a profile for a new one. Runs use the profile on `main` when
   they can fetch it (`RECIPES_CLI_REMOTE=0` turns that off), so a merged profile fix is live for
-  everyone within a day. Claude, Codex, Gemini and Antigravity have run recipes for real; each profile's `verified`
-  block says how far the others got.
+  everyone within a day. Each profile's `verified` block says how far that CLI has got.
 - **Two editions per recipe.** The clone edition is `recipes/<name>/cronsole.json`. The Cronsole
   edition (`recipe-<name>-cronsole`) is generated from it plus `cronsole/native-body.py` for every
   recipe in `NATIVE` in `scripts/build_registry.py`; never hand-write one.
@@ -42,8 +40,7 @@ every coding agent (Claude Code, Codex, Gemini CLI, opencode). Read
   refreshes `homepage/diagram/`). `--check` names cited files that changed; see `docs/diagrams/README.md`.
 - Python 3.10+, stdlib `unittest` (`python -m unittest discover -s tests`), `logging` not `print`
   (the dry-run prompt dump is the one exception).
-- Before a PR: dry-run the recipe you touched, run the tests, `build_registry.py --check`,
-  `check_public.py`.
+- Before a PR: dry-run the recipe you touched, then the tests, `build_registry.py --check` and `check_public.py`.
 
 ## Docs site
 
@@ -57,9 +54,7 @@ READMEs (recipe index, per-recipe, `core/`, `registry/`) stay in the repo, and n
   Refactors, tests and changes nobody can notice need none.
 - **Page map:** `adding-a-recipe.html` covers writing a recipe (`prompt.md`, `run.py`,
   `cronsole.json`, the recipe README, the checks before a PR). `index.html` is the introduction.
-- **How:** edit the HTML by hand (the pages are the source; never re-run the converter). A new
-  `h2`/`h3` needs an `id`, `tabindex="-1"` and an outline entry. The sidebar is repeated in every
-  page, so adding, renaming or removing a page edits every page's sidebar and its neighbours' pagers.
-  `grep -c 'data-page' homepage/docs/*.html` must give the same count for each page.
+- **How:** edit the HTML by hand per the `docs-site` skill (the pages are the source; never re-run
+  the converter).
 - **Links** to a guide point at the docs page, never a repo `.md`.
 - **Every PR body has a `Docs site:` line:** `same PR`, or `no change` and why.
