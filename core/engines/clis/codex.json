@@ -5,6 +5,7 @@
   "binaryEnv": "CODEX_BIN",
   "install": "Install the Codex CLI (npm i -g @openai/codex) and sign in",
   "auth": "A ChatGPT login or OPENAI_API_KEY.",
+  "authEnv": ["OPENAI_API_KEY"],
   "docs": [
     "https://developers.openai.com/codex/cli/reference",
     "https://github.com/openai/codex/releases"

@@ -37,6 +37,8 @@ PROFILE_DIR = Path(__file__).resolve().parent / "clis"
 REMOTE_URL = "https://raw.githubusercontent.com/ai-automation-tools/ai-automation-recipes/main/core/engines/clis/"
 REMOTE_TTL = 24 * 3600
 MISSING = object()
+# The runner, not the agent, calls the image and speech APIs, so the agent never holds these.
+MEDIA_KEYS = ("GEMINI_API_KEY", "OPENAI_API_KEY", "ELEVENLABS_API_KEY")
 
 
 def dig(obj: Any, path: str) -> Any:
@@ -182,6 +184,14 @@ class CliEngine:
             path.write_text(content if isinstance(content, str) else json.dumps(content), encoding="utf-8")
         return home
 
+    def agent_env(self, home: Path | None) -> dict[str, str]:
+        """The agent's environment: ours minus the media keys, except the one its own login needs."""
+        drop = set(MEDIA_KEYS) - set(self.profile.get("authEnv", []))
+        env = {k: v for k, v in os.environ.items() if k not in drop}
+        if home:
+            env.update(HOME=str(home), USERPROFILE=str(home))
+        return env
+
     def run(self, request: EngineRequest) -> EngineResult:
         via = self.profile.get("prompt", "stdin")
         prompt_file = None
@@ -202,7 +212,7 @@ class CliEngine:
                 encoding="utf-8",
                 errors="replace",
                 timeout=request.timeout_s,
-                env={**os.environ, "HOME": str(home), "USERPROFILE": str(home)} if home else None,
+                env=self.agent_env(home),
             )
         except subprocess.TimeoutExpired as exc:
             raise EngineError(f"{self.name} timed out after {request.timeout_s}s") from exc

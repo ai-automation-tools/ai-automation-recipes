@@ -83,6 +83,16 @@ class ClaudeTests(unittest.TestCase):
         self.assertNotIn("--allowedTools", cmd)
         self.assertNotIn("--model", cmd)
 
+    def test_agent_env_drops_media_keys(self):
+        keys = {"GEMINI_API_KEY": "g", "OPENAI_API_KEY": "o", "ELEVENLABS_API_KEY": "e", "PATH_X": "keep"}
+        with mock.patch.dict(os.environ, keys):
+            env = get_engine("claude").agent_env(None)
+            self.assertEqual([k for k in keys if k in env], ["PATH_X"])
+            # a CLI that logs in with a media key keeps that one
+            self.assertEqual(get_engine("gemini").agent_env(Path("/h"))["GEMINI_API_KEY"], "g")
+            self.assertNotIn("OPENAI_API_KEY", get_engine("gemini").agent_env(None))
+            self.assertEqual(get_engine("codex").agent_env(None)["OPENAI_API_KEY"], "o")
+
     def test_result_and_busiest_model(self):
         payload = {"subtype": "success", "is_error": False, "result": "done", "num_turns": 4,
                    "modelUsage": {"claude-haiku-5-5": {"outputTokens": 3}, "claude-sonnet-5-5": {"outputTokens": 900}}}
@@ -228,7 +238,7 @@ class GenericPromptModes(unittest.TestCase):
         with mock.patch("shutil.which", return_value="p"), \
                 mock.patch("subprocess.run", return_value=proc("ok")) as run:
             plain.run(req())
-        self.assertIsNone(run.call_args.kwargs["env"])  # no isolatedHome: the user's own environment
+        self.assertEqual(run.call_args.kwargs["env"].get("HOME"), os.environ.get("HOME"))  # no isolatedHome: the user's own environment
 
 
 class RemoteProfileTests(unittest.TestCase):
