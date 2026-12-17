@@ -73,6 +73,7 @@ python -m unittest discover -s tests          # the profile is complete
 | `binary`, `binaryEnv` | Executable, and an env var that overrides its path |
 | `install`, `auth`, `docs` | Shown when the binary is missing; `docs` is where the upstream routine checks for changes |
 | `skillsDir` | Where this CLI looks for project skills; the runner stages the recipe's skills there |
+| `authEnv` | Media keys (`GEMINI_API_KEY`, `OPENAI_API_KEY`, `ELEVENLABS_API_KEY`) are stripped from the agent's environment; list here the one this CLI logs in with |
 | `toolPolicy` | `allowlist` if `toolArgs` really limits tools, else `advisory` |
 | `claudeAliases` | `true` only if the CLI understands `sonnet` / `opus` / `haiku`. Otherwise a Claude alias means "your default model" |
 | `prompt` | `stdin`, `arg` (put `{prompt}` in `argv`) or `file` (written to `promptFile` in the staging folder, deleted after) |

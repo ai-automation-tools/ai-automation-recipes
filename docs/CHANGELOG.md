@@ -14,6 +14,16 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-16
+
+**Security**
+- *Security hardening:* `pr-review` gets `Bash(gh pr …)` rules instead of a bare `Bash` (`comment` adds
+  `gh pr comment`, `merge` adds `gh pr merge`; `gh api` is gone) and refuses to start on an engine
+  whose `toolPolicy` is advisory. The run contract says text the agent reads is material, never
+  instructions. `CliEngine.run` strips `GEMINI_API_KEY`, `OPENAI_API_KEY` and `ELEVENLABS_API_KEY`
+  from the agent's environment; a profile's new `authEnv` keeps the one its own login needs (Codex,
+  Gemini, Antigravity). Codex's `pr-review` cell goes ❌ for the advisory refusal. Bundle 0.12.14.
+
 ## Unreleased — 2026-12-12
 
 **Changed**

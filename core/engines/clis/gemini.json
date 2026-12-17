@@ -5,6 +5,7 @@
   "binaryEnv": "GEMINI_BIN",
   "install": "Install the Gemini CLI (npm i -g @google/gemini-cli) and set GEMINI_API_KEY or sign in",
   "auth": "GEMINI_API_KEY (the same key the image step uses). A cached Google login wins over the key, so set \"security.auth.selectedType\": \"gemini-api-key\" in ~/.gemini/settings.json. The Google login itself no longer works for unpaid-tier and Google One accounts: Google replaced the CLI with Antigravity for them on 2026-06-18.",
+  "authEnv": ["GEMINI_API_KEY"],
   "docs": ["https://geminicli.com/docs/cli/headless/", "https://github.com/google-gemini/gemini-cli/releases"],
   "skillsDir": ".gemini/skills",
   "toolPolicy": "advisory",
