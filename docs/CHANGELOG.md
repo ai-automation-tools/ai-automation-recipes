@@ -33,6 +33,14 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
   OpenCode 2.5.1, so the OpenCode profile now stands verified on 2.x. Kimi could not answer (its
   sign-in grant was rejected), so its smoke note keeps 2026-10-31. Bundle 0.12.13.
 
+## Unreleased — 2026-12-11
+
+**Added**
+- *CLI coverage:* a roadmap item for a GitHub Copilot CLI profile (`copilot`), held for the
+  maintainer until the installed pre-1.0 build is updated and signed in. `copilot -p` takes
+  `--allow-tool` by kind and emits JSONL, so it would be the second CLI whose recipe tool list is
+  enforced rather than advisory, and it reads `.claude/skills` (monthly roadmap refresh).
+
 ## Unreleased — 2026-12-08
 
 **Changed**
