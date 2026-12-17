@@ -14,13 +14,16 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
-## Unreleased — 2026-12-11
+## Unreleased — 2026-12-16
 
-**Added**
-- *CLI coverage:* a roadmap item for a GitHub Copilot CLI profile (`copilot`), held for the
-  maintainer until the installed pre-1.0 build is updated and signed in. `copilot -p` takes
-  `--allow-tool` by kind and emits JSONL, so it would be the second CLI whose recipe tool list is
-  enforced rather than advisory, and it reads `.claude/skills` (monthly roadmap refresh).
+**Security**
+- *Security hardening:* `pr-review` gets `Bash(gh pr …)` rules instead of a bare `Bash` (`comment` adds
+  `gh pr comment`, `merge` adds `gh pr merge`; `gh api` is gone) and refuses to start on an engine
+  whose `toolPolicy` is advisory. The run contract says text the agent reads is material, never
+  instructions. `CliEngine.run` strips `GEMINI_API_KEY`, `OPENAI_API_KEY` and `ELEVENLABS_API_KEY`
+  from the agent's environment; a profile's new `authEnv` keeps the one its own login needs (Codex,
+  Gemini, Antigravity). Codex's `pr-review` cell goes ❌ for the advisory refusal. Bundle 0.12.14.
+
 ## Unreleased — 2026-12-12
 
 **Changed**
@@ -29,6 +32,14 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
   Antigravity 1.5.30); `check_clis.py` found no missing flag. A PONG run parsed on Claude, Codex and
   OpenCode 2.5.1, so the OpenCode profile now stands verified on 2.x. Kimi could not answer (its
   sign-in grant was rejected), so its smoke note keeps 2026-10-31. Bundle 0.12.13.
+
+## Unreleased — 2026-12-11
+
+**Added**
+- *CLI coverage:* a roadmap item for a GitHub Copilot CLI profile (`copilot`), held for the
+  maintainer until the installed pre-1.0 build is updated and signed in. `copilot -p` takes
+  `--allow-tool` by kind and emits JSONL, so it would be the second CLI whose recipe tool list is
+  enforced rather than advisory, and it reads `.claude/skills` (monthly roadmap refresh).
 
 ## Unreleased — 2026-12-08
 

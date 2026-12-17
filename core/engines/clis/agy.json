@@ -5,6 +5,7 @@
   "binaryEnv": "AGY_BIN",
   "install": "Install the Antigravity CLI (https://antigravity.google/docs/install?tab=cli) and set GEMINI_API_KEY",
   "auth": "GEMINI_API_KEY in the environment (the same key the image step uses). The profile's isolated home sets \"modelProvider\": \"gemini\", which headless use needs: the key alone has no effect, and agy never reads a .env file.",
+  "authEnv": ["GEMINI_API_KEY"],
   "docs": ["https://antigravity.google/docs/install?tab=cli", "https://antigravity.google/docs/cli"],
   "skillsDir": ".agents/skills",
   "toolPolicy": "advisory",

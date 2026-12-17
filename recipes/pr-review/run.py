@@ -22,6 +22,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[1]))
 
 from core import NothingToDo, Recipe, RecipeError, RunContext, run  # noqa: E402
+from core.engines import get_engine  # noqa: E402
 
 MAIN = "review.md"
 MODES = ("report", "comment", "merge")
@@ -34,11 +35,14 @@ MUTATING_RE = re.compile(
     r"|\bgh\s+api\b.*(?:-X|--method)\s*(?:POST|PUT|PATCH|DELETE)\b"
     r"|\bgh\s+(issue|release|repo)\s+(create|delete|edit|close|comment)\b", re.I)
 
+GH_RULES = tuple(f"Bash(gh pr {c}:*)" for c in ("list", "view", "diff", "checks"))
+GH_COMMENT, GH_MERGE = "Bash(gh pr comment:*)", "Bash(gh pr merge:*)"
+
 MODE_RULES = {
     "report": (
         "**Mode: `report`.** Read-only. Write the review and nothing else: no comments, no reviews, "
         "no merges. The only `gh` commands you may run are `gh pr list`, `gh pr view`, `gh pr diff`, "
-        "`gh pr checks` and read-only `gh api` GETs."
+        "and `gh pr checks`."
     ),
     "comment": (
         "**Mode: `comment`.** After deciding each verdict, post exactly one comment per PR with "
@@ -94,11 +98,22 @@ def prs_block(prs: list[dict]) -> str:
     return "\n".join(rows)
 
 
+def tools_for(mode: str, engine: str) -> tuple[str, ...]:
+    """The recipe's tools with the bare `Bash` swapped for the `gh pr` rules this mode allows."""
+    if get_engine(engine).profile.get("toolPolicy") != "allowlist":
+        raise RecipeError(f"pr-review needs an engine that enforces its tool list; {engine} is advisory, "
+                          "so its shell can't be held to `gh pr`. Use an allowlist engine such as claude.")
+    gh_rules = list(GH_RULES) + ([GH_COMMENT] if mode in ("comment", "merge") else []) \
+        + ([GH_MERGE] if mode == "merge" else [])
+    return tuple(t for t in RECIPE.tools if t != "Bash") + tuple(gh_rules)
+
+
 def prepare(ctx: RunContext) -> dict[str, str]:
     prs = list_prs(ctx.args.repo, ctx.args.base)
     if not prs:
         raise NothingToDo(f"no open pull requests in {ctx.args.repo}")
     ctx.state["numbers"] = [int(pr["number"]) for pr in prs]
+    ctx.state["tools"] = tools_for(ctx.args.mode, getattr(ctx.args, "engine", "claude"))
     return {
         "REPO": ctx.args.repo,
         "BASE_RULE": (f"Only PRs into `{ctx.args.base}` are in scope." if ctx.args.base

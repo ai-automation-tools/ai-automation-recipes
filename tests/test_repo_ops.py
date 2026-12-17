@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
 from core import NothingToDo, RecipeError, artifacts, runner  # noqa: E402
+from core.engines import EngineRequest, get_engine  # noqa: E402
 
 
 def load(name: str):
@@ -95,6 +96,34 @@ class PrReviewTests(unittest.TestCase):
                 mod.prepare(ctx)
             with mock.patch.object(subprocess, "run", fake_gh(PRS, auth_rc=1)), self.assertRaises(RecipeError):
                 mod.prepare(ctx)
+
+    def test_tools_are_fenced_to_gh_pr(self):
+        mod = load("pr-review")
+        want = {"report": 4, "comment": 5, "merge": 6}
+        for mode, n in want.items():
+            with tempfile.TemporaryDirectory() as tmp:
+                ctx = ctx_for(Path(tmp), repo="o/r", base=None, mode=mode, engine="claude")
+                with mock.patch.object(subprocess, "run", fake_gh(PRS)):
+                    mod.prepare(ctx)
+                tools = ctx.state["tools"]
+                self.assertNotIn("Bash", tools)
+                self.assertEqual(len([t for t in tools if t.startswith("Bash(gh pr ")]), n)
+                self.assertEqual("Bash(gh pr merge:*)" in tools, mode == "merge")
+                self.assertFalse(any("gh api" in t for t in tools))
+                with mock.patch("shutil.which", return_value="claude"):
+                    argv = get_engine("claude").command(EngineRequest(
+                        prompt="p", workdir=Path(tmp), tools=tuple(tools), model=None))
+                allowed = argv[argv.index("--allowedTools") + 1].split(",")
+                self.assertNotIn("Bash", allowed)
+                self.assertIn("Bash(gh pr view:*)", allowed)
+
+    def test_advisory_engine_refused_before_the_agent_starts(self):
+        mod = load("pr-review")
+        with tempfile.TemporaryDirectory() as tmp:
+            ctx = ctx_for(Path(tmp), repo="o/r", base=None, mode="report", engine="codex")
+            with mock.patch.object(subprocess, "run", fake_gh(PRS)), self.assertRaises(RecipeError) as cm:
+                mod.prepare(ctx)
+            self.assertIn("advisory", str(cm.exception))
 
     def check(self, text: str, mode: str = "report", numbers=(12, 15), **manifest) -> None:
         mod = load("pr-review")

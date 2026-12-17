@@ -7,7 +7,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/stage-public_since_2026--10--14-2ea44f?style=for-the-badge" alt="Stage: public since 2026-10-14">
   <img src="https://img.shields.io/badge/claude-48_of_48-8B5CF6?style=for-the-badge" alt="Claude: 48 of 48">
-  <img src="https://img.shields.io/badge/other_CLIs-14_of_288-F59E0B?style=for-the-badge" alt="Other CLIs: 14 of 288">
+  <img src="https://img.shields.io/badge/other_CLIs-13_of_288-F59E0B?style=for-the-badge" alt="Other CLIs: 13 of 288">
   <a href="README.md"><img src="https://img.shields.io/badge/↩-docs_home-6B7280?style=for-the-badge" alt="Back to docs"></a>
 </p>
 
@@ -59,7 +59,7 @@ build them in this order, one per run, before anything else on this roadmap. Ite
 `core/` or a recipe, so each needs the patch bump and `build_registry.py` run that a bundle change
 needs.
 
-- [ ] **Fence `pr-review`'s shell to the `gh` commands its mode allows** *(Security)* — **What:** in
+- [x] **Fence `pr-review`'s shell to the `gh` commands its mode allows** *(Security)* — **What:** in
       `recipes/pr-review/run.py`, set the run's tools through `ctx.state["tools"]` so Claude gets
       `Bash(gh pr list:*)`, `Bash(gh pr view:*)`, `Bash(gh pr diff:*)` and `Bash(gh pr checks:*)`,
       plus `Bash(gh pr comment:*)` in `comment` mode and that and `Bash(gh pr merge:*)` in `merge`
@@ -74,7 +74,9 @@ needs.
       `tests/test_repo_ops.py` builds the Claude argv for each mode and finds the scoped `Bash(gh …)`
       rules and no bare `Bash`; a test shows `pr-review` on an advisory profile fails before the
       agent starts; and a test in `tests/test_engines.py` shows the agent's environment carries none
-      of the three key names
+      of the three key names — done 2026-12-16: `tools_for()` in `recipes/pr-review/run.py`, the contract line in
+      `core/run-contract.md`, `CliEngine.agent_env`. Gemini, Antigravity and Codex log in with one of
+      those keys, so a profile's `authEnv` keeps it; Codex's `pr-review` cell is now ❌ (advisory)
 - [ ] **Fetched CLI profiles can fix flags, not widen permissions** *(Security)* — **What:** the
       Cronsole editions run on the profiles inside their pinned bundle (`cronsole/native-body.py`
       sets `RECIPES_CLI_REMOTE=0` in the run's environment), matching `SECURITY.md`'s "a fix ships
@@ -199,7 +201,7 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 
 - [x] **Claude** (`claude`): every recipe, through the private fleet — done 2026-10-26
 - [ ] **Codex** (`codex`): `short-story` ran for real on 2026-10-14 (2,835 words in 4 minutes).
-      `funny-ai-content` (2.4 min) and `agent-toolkit` (5.9 min) passed on 0.166.0 on 2026-11-04. On 0.167.0 (2026-11-09) one recipe per tools class failed until the profile was fixed: Windows needs `windows.sandbox` set or every shell command fails, and the user's own `config.toml` was leaking in. With 0.12.6's profile `app-idea-card` (`web`, 2.5 min), `news-digest` (`fetch`, 3.0 min) and `pr-review` (`bash`, report mode) pass. On 0.172.0 (2026-12-02) `app-prototype` (3.5 min), `browser-extension` (4.5), `finance-app-prototype` (3.4), `iam-prototype` (3.5), `browser-game` (3.3) and `mobile-game` (3.3) all pass via `cli_sweep.py`. Next: `pc-game-concept` onward
+      `funny-ai-content` (2.4 min) and `agent-toolkit` (5.9 min) passed on 0.166.0 on 2026-11-04. On 0.167.0 (2026-11-09) one recipe per tools class failed until the profile was fixed: Windows needs `windows.sandbox` set or every shell command fails, and the user's own `config.toml` was leaking in. With 0.12.6's profile `app-idea-card` (`web`, 2.5 min), `news-digest` (`fetch`, 3.0 min) and `pr-review` (`bash`, report mode) passed; since 0.12.14 `pr-review` refuses advisory engines like Codex (its shell can no longer be fenced to `gh pr`), so that cell is ❌ until the *Map recipe tool names* item gives Codex an allowlist. On 0.172.0 (2026-12-02) `app-prototype` (3.5 min), `browser-extension` (4.5), `finance-app-prototype` (3.4), `iam-prototype` (3.5), `browser-game` (3.3) and `mobile-game` (3.3) all pass via `cli_sweep.py`. Next: `pc-game-concept` onward
 - [ ] **OpenCode** (`opencode`): answers a smoke prompt (1.19.3, 2026-10-17). Next: `short-story`,
       then one recipe per tools class, then the rest
 - [ ] **Kimi Code** (`kimi`): answers a smoke prompt (0.18.0, 2026-10-17). Same order as OpenCode
@@ -281,7 +283,7 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
 | [podcast-script-generator](../recipes/podcast-script-generator/README.md) | files | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [podcast-episode](../recipes/podcast-episode/README.md) | files | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [voiceover-script-generator](../recipes/voiceover-script-generator/README.md) | web | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
-| [pr-review](../recipes/pr-review/README.md) | bash | ✅ | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
+| [pr-review](../recipes/pr-review/README.md) | bash | ✅ | ❌ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 | [app-enhancement](../recipes/app-enhancement/README.md) | files | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ |
 
 ### ✨ Enhance

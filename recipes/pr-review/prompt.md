@@ -9,8 +9,8 @@ Target date: **{{DATE_LONG}}** (`{{DATE}}`).
 
 **One exception to the contract above, and only this one:** this recipe has a `Bash` tool so you can
 run the GitHub CLI. Use it for `gh` and nothing else. The only commands you may run are
-`gh pr list`, `gh pr view`, `gh pr diff`, `gh pr checks`, read-only `gh api` GETs, and the mutating
-commands your mode allows below. No `git`, no cloning, no scripts. Never print, echo or write a
+`gh pr list`, `gh pr view`, `gh pr diff`, `gh pr checks`, and the mutating
+commands your mode allows below. Nothing else is permitted, `gh api` included. No `git`, no cloning, no scripts. Never print, echo or write a
 token anywhere.
 
 --------------------------------------------------

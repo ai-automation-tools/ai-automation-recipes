@@ -20,7 +20,7 @@ writing depends on the mode you pick. The default does nothing to the repo.
 |:---|:---|
 | **Output** | `pr-reviews/<YYYY-MM>/<date>_pr-review-<date>/` → `review.md`, `artifact.json` |
 | **Model** | `sonnet` |
-| **Tools** | Read, Write, Edit, Glob, Grep, Skill, Bash (for `gh` only) |
+| **Tools** | Read, Write, Edit, Glob, Grep, Skill, and `Bash` scoped to `gh pr list`, `view`, `diff` and `checks`, plus `gh pr comment` in `comment` mode and `gh pr merge` in `merge` mode. The run refuses an engine whose tool list is advisory (Codex, Gemini, OpenCode, Kimi, Grok, Antigravity), since it could not hold the shell to these |
 | **Skills** | `llm-writing`, `humanizer` |
 | **Needs** | The GitHub CLI installed and logged in. Read access for report mode; write access for comment and merge |
 
