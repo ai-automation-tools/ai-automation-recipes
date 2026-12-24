@@ -74,7 +74,8 @@ def ensure_runtime() -> Path:
 
 def main() -> int:
     home = ensure_runtime()
-    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
+    # RECIPES_CLI_REMOTE=0: run the CLI profiles inside the pinned bundle, never ones fetched from main.
+    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8", RECIPES_CLI_REMOTE="0")
     for name, value in KEYS.items():
         if value and not value.startswith("${secret."):
             env[name] = value

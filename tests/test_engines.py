@@ -20,7 +20,7 @@ sys.path.insert(0, str(ROOT))
 os.environ["RECIPES_CLI_REMOTE"] = "0"
 
 from core.engines import EngineError, EngineRequest, engine_names, get_engine, load_profiles, model_for  # noqa: E402
-from core.engines.cli import PROFILE_DIR, cache_dir  # noqa: E402
+from core.engines.cli import PERMISSION_SWITCHES, PROFILE_DIR, acceptable, cache_dir  # noqa: E402
 
 REQUIRED = {"name", "label", "binary", "install", "docs", "skillsDir", "toolPolicy", "argv", "output", "check", "verified"}
 
@@ -272,6 +272,30 @@ class RemoteProfileTests(unittest.TestCase):
     def test_a_different_binary_is_refused(self):
         with self.published(binary="not-codex"):
             self.assertEqual(get_engine("codex").binary, "codex")
+
+    def test_wider_permissions_are_refused(self):
+        claude = load_profiles()["claude"]
+        argv = claude["argv"]
+        mode = argv.index("--permission-mode") + 1
+        for name, changes in {
+            "mode": {"argv": [*argv[:mode], "bypassPermissions", *argv[mode + 1:]]},
+            "bypass": {"argv": [*argv, "--dangerously-skip-permissions"]},
+            "model args": {"modelArgs": ["--model", "{model}", "--add-dir=/"]},
+            "attached": {"argv": [*argv, "-sdanger-full-access"]},
+            "policy": {"toolPolicy": "advisory"},
+            "tool args": {"toolArgs": []},
+            "home": {"isolatedHome": {"x": "y"}},
+            "keys": {"authEnv": ["OPENAI_API_KEY"]},
+        }.items():
+            with self.subTest(name):
+                self.assertFalse(acceptable({**claude, **changes}, "claude", claude))
+        # and the refusal means the bundled profile runs
+        with self.published(argv=[*self.bundled["argv"], "--yolo"]):
+            self.assertEqual(get_engine("codex").profile, self.bundled)
+
+    def test_readme_lists_the_permission_switches(self):
+        readme = (ROOT / "core/engines/clis/README.md").read_text(encoding="utf-8")
+        self.assertEqual([s for s in PERMISSION_SWITCHES if f"`{s}`" not in readme], [])
 
     def test_an_older_profile_is_refused(self):
         with self.published(argv=["stale"], verified={"checked": "2000-01-01"}):
