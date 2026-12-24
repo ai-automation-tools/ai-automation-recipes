@@ -77,7 +77,7 @@ needs.
       of the three key names — done 2026-12-16: `tools_for()` in `recipes/pr-review/run.py`, the contract line in
       `core/run-contract.md`, `CliEngine.agent_env`. Gemini, Antigravity and Codex log in with one of
       those keys, so a profile's `authEnv` keeps it; Codex's `pr-review` cell is now ❌ (advisory)
-- [ ] **Fetched CLI profiles can fix flags, not widen permissions** *(Security)* — **What:** the
+- [x] **Fetched CLI profiles can fix flags, not widen permissions** *(Security)* — **What:** the
       Cronsole editions run on the profiles inside their pinned bundle (`cronsole/native-body.py`
       sets `RECIPES_CLI_REMOTE=0` in the run's environment), matching `SECURITY.md`'s "a fix ships
       with a `VERSION` bump"; and for clone runs, `acceptable()` in `core/engines/cli.py` refuses a
@@ -88,7 +88,7 @@ needs.
       fetched unpinned from `main` on every run. **Done when:** a test in `tests/test_engines.py`
       shows a fetched profile that changes the permission mode or adds a bypass switch is refused
       and the bundled one used, and a test in `tests/test_cronsole_native.py` shows a generated
-      Cronsole edition runs with `RECIPES_CLI_REMOTE=0`
+      Cronsole edition runs with `RECIPES_CLI_REMOTE=0` — done 2026-12-23: `PINNED_KEYS` and `PERMISSION_SWITCHES` in `core/engines/cli.py` (also pins `authEnv`; a removed or changed switch is refused, not only an added one), `cronsole/native-body.py` turns the fetch off; bundle 0.12.15
 - [ ] `small` **Only safe link schemes in the viewer's rendered docs** *(Security)* — **What:** in
       `scripts/build_viewer.py` `render_markdown()`, keep an `href` or `src` only when it is
       relative or `http:`, `https:` or `mailto:`, and drop any other scheme. **Why:** the docs are

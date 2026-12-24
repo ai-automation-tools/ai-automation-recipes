@@ -33,14 +33,26 @@ the only thing worth protecting.
 A CLI renames a flag and every install breaks the same day. So at run time the engine prefers
 the copy of its profile on this repo's `main`, fetched once a day into your cache
 (`%LOCALAPPDATA%` or `~/.cache`, under `ai-automation-recipes/clis/`). The upstream routine fixes a
-profile in one PR and every clone and Cronsole edition picks it up on its next run, with no update.
+profile in one PR and every clone picks it up on its next run, with no update.
 
-- A fetched profile is used only if it parses, keeps the same `binary` as the bundled one, and
-  isn't older (`verified.checked`). It can change flags and output parsing; it can't swap the
-  executable.
+- A fetched profile is used only if it parses and isn't older (`verified.checked`) than the bundled
+  one. It can change flags and output parsing; it can't change `binary`, `binaryEnv`, `toolPolicy`,
+  `toolArgs`, `isolatedHome`, `authEnv` or a permission switch (below). Those ship with a release.
+- The Cronsole editions never fetch: they run the profiles inside their pinned bundle.
 - Offline, or a bad fetch, means the bundled profile. A run never fails over this.
 - A profile in `RECIPES_CLI_DIR` always wins and is never fetched over.
 - `RECIPES_CLI_REMOTE=0` turns the fetch off (CI does); `RECIPES_CLI_URL` points it at a fork.
+
+### Permission switches
+
+A fetched profile must carry exactly the bundled profile's uses of these in `argv` and `modelArgs`,
+values included (adding, removing or changing one refuses the whole file): `--permission-mode`,
+`--dangerously-skip-permissions`, `--allow-dangerously-skip-permissions`, `--allowedTools`,
+`--allowed-tools`, `--allow`, `--add-dir`, `--settings`, `--mcp-config`, `--sandbox`, `-s`,
+`--dangerously-bypass-approvals-and-sandbox`, `--full-auto`, `-c`, `--config`, `-p`, `--profile`,
+`--ignore-user-config`, `--ignore-rules`, `--approval-mode`, `--yolo`, `-y`, `--skip-trust`,
+`--always-approve`, `--auto`. A new CLI's permission flag goes here and in `PERMISSION_SWITCHES`
+in [`cli.py`](../cli.py).
 
 ## Adding a CLI
 
