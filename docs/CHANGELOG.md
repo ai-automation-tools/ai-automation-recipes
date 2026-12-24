@@ -20,7 +20,7 @@ Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Reci
 - *Security hardening:* a CLI profile fetched from `main` can fix flags but not widen permissions:
   one that changes `binary`, `binaryEnv`, `toolPolicy`, `toolArgs`, `isolatedHome`, `authEnv` or a
   permission switch is refused and the bundled one used. Cronsole editions no longer fetch at all.
-  Bundle 0.12.15.
+  Bundle 0.12.15. The run diagram is re-pinned.
 
 ## Unreleased — 2026-12-16
 

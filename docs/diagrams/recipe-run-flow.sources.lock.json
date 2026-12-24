@@ -1,13 +1,13 @@
 {
-  "revision": "6f9c01ab1c72a5df7595ce01c5accd645bafea7b",
+  "revision": "f1beafabc022475f65a004469844f8c366cbbdcc",
   "files": {
     "core/artifacts.py": "c2779e65181f26463bd7570f2696746d7e43b795",
     "core/deliver.py": "1985a8fae5e0ab64486c2ae665022d327db461ea",
     "core/engines/__init__.py": "13a97309ce44a572e0e39b223baa4b5bc31b80b4",
-    "core/engines/cli.py": "43de79c779f05db7aed2f3dacc61d203a7692707",
+    "core/engines/cli.py": "175fb96fb9bda8a8cbd0ada73eecc9e1b1eb10be",
     "core/images/__init__.py": "cf41073087557c7d0d10d21780edd001fdc0cd2f",
     "core/runner.py": "0ea096f0efebadebd54f57ed2e215893eab24527",
-    "cronsole/native-body.py": "c1f02b1eb6ab63bcda05b5a912f82df613e4e208",
+    "cronsole/native-body.py": "a33ed648fce4efa26333f6b7eead8eb9b8eb470a",
     "cronsole/viewer-rebuild.json": "90479acbc022ef8aecc3f4d767c14fac354ae40a",
     "recipes/app-idea-card/cronsole.json": "b1267ff1e66139e9c60027704bea88e570ea6303",
     "recipes/app-idea-card/run.py": "dd2dc8e3f96cc4b2987095a416106dd17fda7a03",
