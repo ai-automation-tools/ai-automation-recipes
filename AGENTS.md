@@ -25,7 +25,8 @@ Public recipes for scheduled Claude Code automations, importable into Cronsole. 
   profile. Add or fix a CLI by editing a profile, then `python scripts/check_clis.py <name>`;
   `scripts/new_cli.py <binary>` drafts a profile for a new one. Runs use the profile on `main` when
   they can fetch it (`RECIPES_CLI_REMOTE=0` turns that off), so a merged profile fix is live for
-  everyone within a day. Each profile's `verified` block says how far that CLI has got.
+  every clone within a day. Cronsole editions never fetch, and a fetched profile can't change
+  permissions (`PINNED_KEYS`, `PERMISSION_SWITCHES`); those fixes need a `VERSION` bump. Each profile's `verified` block says how far that CLI has got.
 - **Two editions per recipe.** The clone edition is `recipes/<name>/cronsole.json`. The Cronsole
   edition (`recipe-<name>-cronsole`) is generated from it plus `cronsole/native-body.py` for every
   recipe in `NATIVE` in `scripts/build_registry.py`; never hand-write one.

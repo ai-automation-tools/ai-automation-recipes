@@ -14,15 +14,28 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-28
+
+**Changed**
+- *Diagram:* re-pinned the recipe run map and moved its `core/engines/cli.py` line ranges; the engine run node now also cites `agent_env`.
+
 ## Unreleased — 2026-12-27
 
 **Changed**
 - *CLI coverage:* upstream check. Every profile's `verified` block moves to the installed CLI
   (Claude Code 2.1.358, Codex 0.180.0, Gemini 0.74.1, OpenCode 2.6.7, Kimi 2.4.1, Grok 1.0.116,
   Antigravity 1.6.4); every flag is still in `--help`, and a PONG prompt parsed on Claude, Codex and
-  OpenCode. No flag or output rule changed. Bundle 0.12.15.
+  OpenCode. No flag or output rule changed. Bundle 0.12.16.
 - The roadmap's two dated model removals (Gemini TTS 2027-01-30, ElevenLabs `music_v1` 2027-01-31)
   move to the top, and the Kimi prompt item names the new `--stdin` / `--file` flags.
+
+## Unreleased — 2026-12-23
+
+**Security**
+- *Security hardening:* a CLI profile fetched from `main` can fix flags but not widen permissions:
+  one that changes `binary`, `binaryEnv`, `toolPolicy`, `toolArgs`, `isolatedHome`, `authEnv` or a
+  permission switch is refused and the bundled one used. Cronsole editions no longer fetch at all.
+  Bundle 0.12.15. The run diagram is re-pinned.
 
 ## Unreleased — 2026-12-16
 

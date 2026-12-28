@@ -122,7 +122,9 @@ config gets in the way of a headless run, as Antigravity's MCP servers do. Each 
 `verified` block says which. `scripts/check_clis.py` checks every flag a profile passes against the
 installed CLI's `--help`, and the weekly upstream routine ([UPSTREAMS.md](UPSTREAMS.md)) keeps the
 profiles current. At run time the engine uses the newest profile on `main` (cached a day, bundled
-copy as the fallback), so a fix reaches every install without an update.
+copy as the fallback), so a fix reaches every clone without an update. A fetched profile can't change
+what the agent is allowed to do (see [*Staying current*](../core/engines/clis/README.md#staying-current)),
+and the Cronsole editions never fetch: they run the profiles in their pinned bundle.
 
 Adding one means a profile, no code; `scripts/new_cli.py <binary>` drafts it from the CLI's `--help`. Recipes don't change: they name their tools the way Claude Code
 does; a CLI with no per-tool allowlist gets them through the prompt's contract.

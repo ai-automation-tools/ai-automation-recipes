@@ -123,6 +123,16 @@ class SetupTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {"LOCALAPPDATA": str(home.parent.parent), "XDG_CACHE_HOME": ""}):
             self.assertEqual(ns["ensure_runtime"](), home)  # second run: no download
 
+    def test_runs_on_the_bundled_profiles(self):
+        ns, home = self.run_setup()
+        ns["ensure_runtime"] = lambda: home
+        run = mock.Mock(return_value=mock.Mock(returncode=0))
+        ns["subprocess"] = mock.Mock(run=run, STDOUT=-2)
+        env = {"LOCALAPPDATA": str(home.parent.parent), "XDG_CACHE_HOME": "", "RECIPES_CLI_REMOTE": "1"}
+        with mock.patch.dict(os.environ, env), mock.patch("builtins.print"):
+            ns["main"]()
+        self.assertEqual(run.call_args.kwargs["env"]["RECIPES_CLI_REMOTE"], "0")
+
     def test_refuses_a_bundle_with_the_wrong_hash(self):
         with self.assertRaises(SystemExit) as cm:
             self.run_setup(sha="0" * 64)

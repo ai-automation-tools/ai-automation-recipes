@@ -7,7 +7,7 @@
     "output": "docs/diagrams/recipe-run-flow.html",
     "repository": {
       "url": "https://github.com/ai-automation-tools/ai-automation-recipes.git",
-      "revision": "6f9c01ab1c72a5df7595ce01c5accd645bafea7b"
+      "revision": "f1beafabc022475f65a004469844f8c366cbbdcc"
     }
   },
   "lanes": [
@@ -103,7 +103,7 @@
         {
           "path": "cronsole/native-body.py",
           "line": 75,
-          "end_line": 93
+          "end_line": 94
         },
         {
           "path": "scripts/build_registry.py",
@@ -230,8 +230,8 @@
         },
         {
           "path": "core/engines/cli.py",
-          "line": 185,
-          "end_line": 214
+          "line": 196,
+          "end_line": 233
         }
       ]
     },
@@ -250,8 +250,8 @@
         },
         {
           "path": "core/engines/cli.py",
-          "line": 306,
-          "end_line": 331
+          "line": 325,
+          "end_line": 368
         }
       ]
     },
@@ -475,7 +475,7 @@
       "title": "Any CLI, one contract",
       "items": [
         "claude, codex, gemini, opencode, kimi, grok: one JSON profile each",
-        "The newest profile on main is fetched, cached a day; RECIPES_CLI_REMOTE=0 turns it off",
+        "Clones fetch main's profile daily; it can't widen permissions. Cronsole editions never fetch",
         "The skills folder is removed after the run, never published"
       ]
     },
