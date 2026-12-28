@@ -40,8 +40,8 @@
     ]
   },
   "verified": {
-    "version": "1.0.106",
-    "checked": "2026-12-12",
+    "version": "1.0.116",
+    "checked": "2026-12-27",
     "liveRun": false,
     "smoke": "flags checked against --help only; not logged in on the maintainer's machine"
   },
