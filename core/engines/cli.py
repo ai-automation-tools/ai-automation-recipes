@@ -39,6 +39,15 @@ REMOTE_TTL = 24 * 3600
 MISSING = object()
 # The runner, not the agent, calls the image and speech APIs, so the agent never holds these.
 MEDIA_KEYS = ("GEMINI_API_KEY", "OPENAI_API_KEY", "ELEVENLABS_API_KEY")
+# What a fetched profile may not change from the bundled one: what the agent is allowed to do.
+PINNED_KEYS = ("binary", "binaryEnv", "toolPolicy", "toolArgs", "isolatedHome", "authEnv")
+# Approval, sandbox and permission switches; listed in clis/README.md too (a test keeps them in step).
+PERMISSION_SWITCHES = frozenset("""
+    --permission-mode --dangerously-skip-permissions --allow-dangerously-skip-permissions
+    --allowedTools --allowed-tools --allow --add-dir --settings --mcp-config
+    --sandbox -s --dangerously-bypass-approvals-and-sandbox --full-auto -c --config -p --profile
+    --ignore-user-config --ignore-rules --approval-mode --yolo -y --skip-trust --always-approve --auto
+""".split())
 
 
 def dig(obj: Any, path: str) -> Any:
@@ -297,18 +306,36 @@ def cache_dir() -> Path:
     return Path(base) / "ai-automation-recipes" / "clis"
 
 
-def acceptable(data: Any, name: str, bundled: dict[str, Any] | None) -> bool:
-    """A fetched profile is used only if it is well formed and can't swap the executable.
+def permission_switches(profile: dict[str, Any]) -> list[tuple[str, str]]:
+    """Every permission switch in `argv` and `modelArgs`, each with the value after it."""
+    found = []
+    for key in ("argv", "modelArgs"):
+        tokens = [str(t) for t in profile.get(key) or []]
+        for i, token in enumerate(tokens):
+            flag, eq, value = token.partition("=")
+            if token[:1] == "-" and token[1:2] != "-" and len(token) > 2:  # attached: -sVALUE
+                flag, eq, value = token[:2], "=", token[2:].removeprefix("=")
+            if flag not in PERMISSION_SWITCHES:
+                continue
+            after = tokens[i + 1] if i + 1 < len(tokens) else ""
+            found.append((flag, value if eq else "" if after.startswith(("-", "@")) else after))
+    return sorted(found)
 
-    The remote copy may change flags and output parsing, which is the point; it may not point a
-    bundled engine at a different binary, and it may not be older than what shipped.
+
+def acceptable(data: Any, name: str, bundled: dict[str, Any] | None) -> bool:
+    """A fetched profile is used only if it is well formed and can't widen what the agent may do.
+
+    The remote copy may change flags and output parsing, which is the point. For a bundled engine it
+    may not change `PINNED_KEYS` or any permission switch, and it may not be older than what shipped.
     """
     if not (isinstance(data, dict) and data.get("name") == name and data.get("binary")
             and isinstance(data.get("argv"), list) and isinstance(data.get("output", {}), dict)):
         return False
     if bundled is None:
         return True
-    if (data["binary"], data.get("binaryEnv")) != (bundled["binary"], bundled.get("binaryEnv")):
+    if any(data.get(k) != bundled.get(k) for k in PINNED_KEYS):
+        return False
+    if permission_switches(data) != permission_switches(bundled):
         return False
     return str(data.get("verified", {}).get("checked", "")) >= str(bundled.get("verified", {}).get("checked", ""))
 

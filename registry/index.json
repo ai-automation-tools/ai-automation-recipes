@@ -29,7 +29,7 @@
     {
       "id": "recipe-3d-print-design-cronsole",
       "name": "AI Recipe: 3D Print Design (Cronsole)",
-      "description": "Claude researches what sells and writes one original FDM-printable product design — README spec, machine-readable design-spec.json, sources and a product mockup — precise enough to model in CAD. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches what sells and writes one original FDM-printable product design — README spec, machine-readable design-spec.json, sources and a product mockup — precise enough to model in CAD. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "3d-printing",
@@ -47,7 +47,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-3d-print-design-cronsole.json",
-      "sha256": "34d3ab8d29e9cac4c1d08b6ffd92864ad2de2869d8c7e3c7e513018cb915338f"
+      "sha256": "aec328e3f29a311bc38c38a0072d26878db895add25412aa539215483559e813"
     },
     {
       "id": "recipe-agent-persona",
@@ -77,7 +77,7 @@
     {
       "id": "recipe-agent-persona-cronsole",
       "name": "AI Recipe: Agent Persona (Known Figure) (Cronsole)",
-      "description": "Claude researches one well-known real person or established fictional character and writes a debate-ready, second-person persona card any model can adopt, rotating across ten subcategories, with an illustrated portrait cover and a square chat avatar when an image key is set. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches one well-known real person or established fictional character and writes a debate-ready, second-person persona card any model can adopt, rotating across ten subcategories, with an illustrated portrait cover and a square chat avatar when an image key is set. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "agents",
@@ -95,7 +95,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-agent-persona-cronsole.json",
-      "sha256": "9d05311729415c3b5144ac38b71e8742f98feb53068fba0d19edb3afd0e6bc32"
+      "sha256": "4419f82c50ace387a78835b7a191724527fd1e058dde97132e2f1b052620def2"
     },
     {
       "id": "recipe-agent-persona-original",
@@ -125,7 +125,7 @@
     {
       "id": "recipe-agent-persona-original-cronsole",
       "name": "AI Recipe: Original Agent Persona (Cronsole)",
-      "description": "Claude invents one original, debate-ready character in a rotating archetype group and writes a portable second-person persona card any model can adopt, with an illustrated portrait cover and a square chat avatar when an image key is set. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude invents one original, debate-ready character in a rotating archetype group and writes a portable second-person persona card any model can adopt, with an illustrated portrait cover and a square chat avatar when an image key is set. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "agents",
@@ -143,7 +143,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-agent-persona-original-cronsole.json",
-      "sha256": "48cb20c62d6315573e3095feec57f28e02488fd014664b164429bfe35555d8f6"
+      "sha256": "b54d0d4b6f0e6a80b14951dc9d9476ce649e063798054198410fbcde39723760"
     },
     {
       "id": "recipe-agent-toolkit",
@@ -174,7 +174,7 @@
     {
       "id": "recipe-agent-toolkit-cronsole",
       "name": "AI Recipe: Agent Toolkit (Cronsole)",
-      "description": "Claude researches 24+ things to install into an LLM or coding agent — skills, commands, MCP servers, plugins, hooks, harnesses — half proven, half new. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches 24+ things to install into an LLM or coding agent — skills, commands, MCP servers, plugins, hooks, harnesses — half proven, half new. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -193,7 +193,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-agent-toolkit-cronsole.json",
-      "sha256": "d0daca3f31077bbfb1f4128ef3831dbc3bacb44e0dc567cd564ddd34549205ba"
+      "sha256": "1a5500bd2b1b493c05ad04e05c095bcf3c2090752c1d3a5a47f8a536939a8aba"
     },
     {
       "id": "recipe-ai-map",
@@ -223,7 +223,7 @@
     {
       "id": "recipe-ai-map-cronsole",
       "name": "AI Recipe: AI Map (Cronsole)",
-      "description": "Claude researches 8–20 real places on a rotating theme and builds a standalone interactive Leaflet map with categories, popups and directions links, plus a companion guide, sources, and a cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches 8–20 real places on a rotating theme and builds a standalone interactive Leaflet map with categories, popups and directions links, plus a companion guide, sources, and a cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -241,7 +241,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-ai-map-cronsole.json",
-      "sha256": "b3e63911d261e9fb38f7e34133ebef2851fa97a839a2b7b3202205c8e80d569c"
+      "sha256": "94a7b14fd79d99ba3ecfdc6a0d2f930ea79d6840340908b8b20382481cdf5d8e"
     },
     {
       "id": "recipe-ai-meme-generator",
@@ -271,7 +271,7 @@
     {
       "id": "recipe-ai-meme-generator-cronsole",
       "name": "AI Recipe: AI Meme (Cronsole)",
-      "description": "Claude invents one original AI-and-tech-themed meme in a rotating theme, never a copied template or a real person, and the runner renders it square with the caption baked in. Optional idea queue via meme-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude invents one original AI-and-tech-themed meme in a rotating theme, never a copied template or a real person, and the runner renders it square with the caption baked in. Optional idea queue via meme-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -289,7 +289,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-ai-meme-generator-cronsole.json",
-      "sha256": "ac975be4f972fc75483c2f6d94127dac7afe0f02c8e8d3559200fe7098d207d5"
+      "sha256": "d648f1b613b5ee919e202c6a54aa85e123dff9573900f3d721b2df179d809d52"
     },
     {
       "id": "recipe-ai-stack-radar",
@@ -319,7 +319,7 @@
     {
       "id": "recipe-ai-stack-radar-cronsole",
       "name": "AI Recipe: AI Stack Radar (Cronsole)",
-      "description": "Claude researches 24+ hosted AI products, sorted into buckets by the job they do, each with what it replaces and what it costs. Dedups against every earlier run; exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches 24+ hosted AI products, sorted into buckets by the job they do, each with what it replaces and what it costs. Dedups against every earlier run; exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -337,7 +337,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-ai-stack-radar-cronsole.json",
-      "sha256": "29414f2967da467dfb712fb4050a1d9d2d0031179a7e3e34ed4383d1ec03e2a6"
+      "sha256": "8cfa268f3a17323d4e212a09fa4902cbf64f3f3778eed036637a8af65decc96f"
     },
     {
       "id": "recipe-alternate-history",
@@ -367,7 +367,7 @@
     {
       "id": "recipe-alternate-history-cronsole",
       "name": "AI Recipe: Alternate History (Cronsole)",
-      "description": "Claude writes an eight-section \"what if\" timeline from one real historical divergence, with a portrait cover and one rendered 16:9 scene per section when an image key is set. Optional premise queue via alt-history-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes an eight-section \"what if\" timeline from one real historical divergence, with a portrait cover and one rendered 16:9 scene per section when an image key is set. Optional premise queue via alt-history-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -385,7 +385,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-alternate-history-cronsole.json",
-      "sha256": "d0f8eb8fb705da33aa94b9a8fadef12e912d65b239309c69be0182e59205f8bb"
+      "sha256": "09ff5afb40dde63885e9ce54a7aada22659b629001bc0a506a9edff72a0ff684"
     },
     {
       "id": "recipe-app-enhancement",
@@ -415,7 +415,7 @@
     {
       "id": "recipe-app-enhancement-cronsole",
       "name": "AI Recipe: App Enhancement (Cronsole)",
-      "description": "Claude ships one small additive enhancement to one static web app in a folder you name (the least-enhanced app each run): a filter, a shortcut, an export, an empty state, an accessibility fix. It edits a copy, the runner diffs it into a patch and checks the page still loads clean; the patch is only applied to your app when you say so. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Needs the apps folder on the machine Cronsole runs on. Starts with apply=no, so your apps are only changed once you switch it to yes.",
+      "description": "Claude ships one small additive enhancement to one static web app in a folder you name (the least-enhanced app each run): a filter, a shortcut, an export, an empty state, an accessibility fix. It edits a copy, the runner diffs it into a patch and checks the page still loads clean; the patch is only applied to your app when you say so. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Needs the apps folder on the machine Cronsole runs on. Starts with apply=no, so your apps are only changed once you switch it to yes.",
       "category": "dev-workflow",
       "tags": [
         "ai",
@@ -433,7 +433,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-app-enhancement-cronsole.json",
-      "sha256": "852940e120b630d8f74a3c75a7344f425af606d23af18df091fcc7fe13c88a48"
+      "sha256": "511cd9f8e0aea4fd107b211a8b794bb7248f464c45693c56413d10a61bbb5e29"
     },
     {
       "id": "recipe-app-idea-card",
@@ -462,7 +462,7 @@
     {
       "id": "recipe-app-idea-card-cronsole",
       "name": "AI Recipe: App Idea Card (Cronsole)",
-      "description": "Claude researches a current trend and writes a one-page app pitch (problem, user, MVP, monetization, risks, sources) with a concept-art cover. Rotates across five categories so the backlog stays balanced. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a current trend and writes a one-page app pitch (problem, user, MVP, monetization, risks, sources) with a concept-art cover. Rotates across five categories so the backlog stays balanced. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -479,7 +479,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-app-idea-card-cronsole.json",
-      "sha256": "86bef678c5ff4d085c42e8a5fb4733f95390c64aaade2700463426de13cfad06"
+      "sha256": "aa85802d032e222a90c19d9b3e19e7d0992c58f1094a003ae8ca157fdff915f2"
     },
     {
       "id": "recipe-app-prototype",
@@ -509,7 +509,7 @@
     {
       "id": "recipe-app-prototype-cronsole",
       "name": "AI Recipe: App Prototype (Cronsole)",
-      "description": "Claude researches a current trend and builds a runnable single-page app prototype — README pitch, requirements, HTML/CSS/JS and sample data — with a concept-art cover. Opens from file://, no build step. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a current trend and builds a runnable single-page app prototype — README pitch, requirements, HTML/CSS/JS and sample data — with a concept-art cover. Opens from file://, no build step. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -527,7 +527,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-app-prototype-cronsole.json",
-      "sha256": "30ce6c1f9aa4b2bcdd60d47e09994661a90f30e67f4b7f60672b8d60f74cd23e"
+      "sha256": "9e56d7a07fe22c616376a3d17957c3d427a77393ccbab0fe599958a3aff07417"
     },
     {
       "id": "recipe-browser-extension",
@@ -557,7 +557,7 @@
     {
       "id": "recipe-browser-extension-cronsole",
       "name": "AI Recipe: Browser Extension (Cronsole)",
-      "description": "Claude researches a current pain point and builds a loadable Manifest V3 extension plus a mock-browser demo that shares the popup's code — README pitch, requirements, permissions table — with a concept-art cover. Structure and scripts are checked before publishing. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a current pain point and builds a loadable Manifest V3 extension plus a mock-browser demo that shares the popup's code — README pitch, requirements, permissions table — with a concept-art cover. Structure and scripts are checked before publishing. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -575,7 +575,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-browser-extension-cronsole.json",
-      "sha256": "9fbcb1e782ba9c7751faae67f3f0ef6e18443f2ca492a634f2b27fb7194e4abf"
+      "sha256": "8e5f28838153e51f0a51a394c17d703a1e38ae1bee70d3bc409bbeba5f82e2a0"
     },
     {
       "id": "recipe-browser-game",
@@ -604,7 +604,7 @@
     {
       "id": "recipe-browser-game-cronsole",
       "name": "AI Recipe: Browser Game (Cronsole)",
-      "description": "Claude designs and builds a complete single-file HTML game in a rotating genre — playable from file://, touch-aware, syntax-checked before it is published — with a design brief and key-art cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude designs and builds a complete single-file HTML game in a rotating genre — playable from file://, touch-aware, syntax-checked before it is published — with a design brief and key-art cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -621,7 +621,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-browser-game-cronsole.json",
-      "sha256": "a9d59a3a477bbabbd749d6a22af05c3e49780995a3a33e543e7f792b519842de"
+      "sha256": "26fc6ac8f08ba763ca996a9583aea95a1a943e2b9f221dbad6ddc04c7da11331"
     },
     {
       "id": "recipe-comics",
@@ -651,7 +651,7 @@
     {
       "id": "recipe-comics-cronsole",
       "name": "AI Recipe: Comic (Cronsole)",
-      "description": "Claude writes a four-panel comic strip in a rotating topic — script with dialogue, original fictional characters only — and the runner renders the full-page strip with short balloon lettering. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes a four-panel comic strip in a rotating topic — script with dialogue, original fictional characters only — and the runner renders the full-page strip with short balloon lettering. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -669,7 +669,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-comics-cronsole.json",
-      "sha256": "874cb7e5d7b72da8cb56270debaa2e55fd96f6e541f1e60c805cf4e9e496acd2"
+      "sha256": "b846d917c69e187bf3626c2cd204c9153e1507eaa388cc579a64fed08d4dd4aa"
     },
     {
       "id": "recipe-content-idea-gen",
@@ -699,7 +699,7 @@
     {
       "id": "recipe-content-idea-gen-cronsole",
       "name": "AI Recipe: Content Idea (Cronsole)",
-      "description": "Claude researches what is working on social platforms in a rotating topic area and pitches one automatable content series — hook, treatment, automation angle, sources — with a cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches what is working on social platforms in a rotating topic area and pitches one automatable content series — hook, treatment, automation angle, sources — with a cover. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -717,7 +717,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-content-idea-gen-cronsole.json",
-      "sha256": "868c87c229951a7cfe9017b48f96d08760168f16e4eccf2e8b612c3eeca5f239"
+      "sha256": "acec7f4d2ea317baac23c4842042d871e2bcf7ddae48ea4c5d2634098aec99dd"
     },
     {
       "id": "recipe-cool-websites",
@@ -747,7 +747,7 @@
     {
       "id": "recipe-cool-websites-cronsole",
       "name": "AI Recipe: Cool Websites (Cronsole)",
-      "description": "Claude finds and verifies 28+ genuinely useful, lesser-known websites across 8–12 categories, never repeating an earlier run. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude finds and verifies 28+ genuinely useful, lesser-known websites across 8–12 categories, never repeating an earlier run. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -765,7 +765,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-cool-websites-cronsole.json",
-      "sha256": "90348c534ce4e03674fddfb620cbcd802e402b311b7171fb033e15f66db90d51"
+      "sha256": "c241fb4ad12639af37a43df2384be2d5a988eeda48ef4ec9a7bc27d9bade246b"
     },
     {
       "id": "recipe-family-recipe",
@@ -794,7 +794,7 @@
     {
       "id": "recipe-family-recipe-cronsole",
       "name": "AI Recipe: Family Recipe (Cronsole)",
-      "description": "Claude researches a well-loved family dish from a rotating cuisine and writes a cookable recipe with complete allergen labeling, gated by a food-safety scanner, plus a cover and a self-contained Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a well-loved family dish from a rotating cuisine and writes a cookable recipe with complete allergen labeling, gated by a food-safety scanner, plus a cover and a self-contained Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -811,7 +811,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-family-recipe-cronsole.json",
-      "sha256": "68af2a10040c28f6f7c1a0125f143ef1643b1feda751e5e93db38a42ddfba87a"
+      "sha256": "9fbe1332a3acda3ad608ae5351aa939e679a75892ca3effeaeadc553a808a3f0"
     },
     {
       "id": "recipe-finance-app-prototype",
@@ -841,7 +841,7 @@
     {
       "id": "recipe-finance-app-prototype-cronsole",
       "name": "AI Recipe: Finance App Prototype (Cronsole)",
-      "description": "Claude builds a runnable personal-finance app prototype (budgeting, saving, rewards, debt, investing tools…) on synthetic data, rotating themes so the catalogue stays balanced. Educational tooling, not advice. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude builds a runnable personal-finance app prototype (budgeting, saving, rewards, debt, investing tools…) on synthetic data, rotating themes so the catalogue stays balanced. Educational tooling, not advice. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -859,7 +859,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-finance-app-prototype-cronsole.json",
-      "sha256": "d3332bcce184627952c7743e4202e6ce25e55a05f16c3e8386f59a7512f07172"
+      "sha256": "f5b6847f9db097a4b8560e4dfbfc5a5fe9a68d7c57c65b5d61c921420d73888f"
     },
     {
       "id": "recipe-finance-digest",
@@ -891,7 +891,7 @@
     {
       "id": "recipe-finance-digest-cronsole",
       "name": "AI Recipe: Finance Digest (Cronsole)",
-      "description": "Claude writes one of eight money briefings: a stock-market recap, paper trade ideas, a strategy brief, Chase Ultimate Rewards news, card sign-up bonuses, live transfer bonuses, the shopping-portal stack, or a cashback-portal leaderboard. The runner fetches the topic's feeds and rotates topics; market levels come from public pages the agent reads and cites. Every edition ends with the same Not Financial Advice section. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes one of eight money briefings: a stock-market recap, paper trade ideas, a strategy brief, Chase Ultimate Rewards news, card sign-up bonuses, live transfer bonuses, the shopping-portal stack, or a cashback-portal leaderboard. The runner fetches the topic's feeds and rotates topics; market levels come from public pages the agent reads and cites. Every edition ends with the same Not Financial Advice section. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -911,7 +911,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-finance-digest-cronsole.json",
-      "sha256": "731e1c991fe28385bc0239db7b37acb52a2a09230246dc907b70d9acea73e24d"
+      "sha256": "860a51ef1673687ad32508f4758f17196a83ecd32d904e356f0a22954753a001"
     },
     {
       "id": "recipe-finance-toolkit",
@@ -942,7 +942,7 @@
     {
       "id": "recipe-finance-toolkit-cronsole",
       "name": "AI Recipe: Finance Toolkit (Cronsole)",
-      "description": "Claude researches 22+ financial tools — market-data APIs, backtesting, broker SDKs, ledgers, finance AI — with verified free-tier caps. Never investment advice. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches 22+ financial tools — market-data APIs, backtesting, broker SDKs, ledgers, finance AI — with verified free-tier caps. Never investment advice. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -961,7 +961,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-finance-toolkit-cronsole.json",
-      "sha256": "8d1b10b250d51719081216a105b85487ca548ffd052cac485eed3e3e7840d330"
+      "sha256": "a09ceb5121dbcac5e50b21834be0e2edac5839bc788d00d0d4fd8a8f65c68d97"
     },
     {
       "id": "recipe-funny-ai-content",
@@ -991,7 +991,7 @@
     {
       "id": "recipe-funny-ai-content-cronsole",
       "name": "AI Recipe: Funny AI Content (Cronsole)",
-      "description": "Claude writes one satirical content concept about an absurd AI-agent use case — the bit, script beats, the fake automation angle — with a wordless cover gag. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes one satirical content concept about an absurd AI-agent use case — the bit, script beats, the fake automation angle — with a wordless cover gag. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1009,7 +1009,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-funny-ai-content-cronsole.json",
-      "sha256": "b64bfc6f52da2c0a7a07aa9f25b729f213ff3482c460ffccfefcfe2a0197d529"
+      "sha256": "4975db87eb2940089ee684d9b521ab3e30801b87c1af927d5bb8fea4a1a5975e"
     },
     {
       "id": "recipe-future-cities",
@@ -1039,7 +1039,7 @@
     {
       "id": "recipe-future-cities-cronsole",
       "name": "AI Recipe: Future Cities 2500 (Cronsole)",
-      "description": "Claude imagines a real city 475 years forward — landmarks, climate adaptation, transport, a named colour grade — and the runner renders one cinematic 16:9 cityscape. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude imagines a real city 475 years forward — landmarks, climate adaptation, transport, a named colour grade — and the runner renders one cinematic 16:9 cityscape. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1057,7 +1057,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-future-cities-cronsole.json",
-      "sha256": "9a52c0114aefed87a52c351252c43e671ddab19dd34047a3ab7efa0bb2266141"
+      "sha256": "2c25d267740db080d1ce61c151d9ccf65694b77140c71f0065c8e27c9a3ad11d"
     },
     {
       "id": "recipe-iam-prototype",
@@ -1089,7 +1089,7 @@
     {
       "id": "recipe-iam-prototype-cronsole",
       "name": "AI Recipe: IAM App Prototype (Cronsole)",
-      "description": "Claude builds a runnable identity-and-access-management tool prototype (certification triage, lifecycle tracing, role mining, break-glass review, access-request UX…) on synthetic data, rotating ten IAM pain areas so the catalogue stays balanced. Vendor-neutral; speaks SCIM, OIDC and SAML, never one product. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude builds a runnable identity-and-access-management tool prototype (certification triage, lifecycle tracing, role mining, break-glass review, access-request UX…) on synthetic data, rotating ten IAM pain areas so the catalogue stays balanced. Vendor-neutral; speaks SCIM, OIDC and SAML, never one product. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1109,7 +1109,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-iam-prototype-cronsole.json",
-      "sha256": "eacbe6ede7911ee28178c3b78c6c0ff80c420a1559dabbadd786d2a57c3720e3"
+      "sha256": "5ef12cc5cf8d3632405c3315a3ad923fb630b755d4f1442f5e2caeaf936809fd"
     },
     {
       "id": "recipe-icon-packs",
@@ -1139,7 +1139,7 @@
     {
       "id": "recipe-icon-packs-cronsole",
       "name": "AI Recipe: Icon Pack (Cronsole)",
-      "description": "Claude designs a cohesive pack of 12 icons and draws each symbol as SVG; code adds an identical container to all twelve and ships SVG, transparent 1024 px PNG and multi-size ICO. No image model involved. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude designs a cohesive pack of 12 icons and draws each symbol as SVG; code adds an identical container to all twelve and ships SVG, transparent 1024 px PNG and multi-size ICO. No image model involved. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1157,7 +1157,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-icon-packs-cronsole.json",
-      "sha256": "c1b8612f9d8d64ea03c0757bc0765101a7316019c5af4a0fb1c0f62d21880aba"
+      "sha256": "c3e2de8b03633fda889f061a06a9423cd7a1493308a9886072319a5c9d60b85a"
     },
     {
       "id": "recipe-image-collections",
@@ -1187,7 +1187,7 @@
     {
       "id": "recipe-image-collections-cronsole",
       "name": "AI Recipe: Image Collections (Cronsole)",
-      "description": "Advances every long-running image collection by one researched entry — Science Breakthroughs year by year, Technology Milestones, Exoplanets, or your own — configured in an editable collections.json. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Advances every long-running image collection by one researched entry — Science Breakthroughs year by year, Technology Milestones, Exoplanets, or your own — configured in an editable collections.json. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1205,7 +1205,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-image-collections-cronsole.json",
-      "sha256": "3eff08613d592106ddd31304d379c95e6f740e01f25029fe586b06cdc96c3c50"
+      "sha256": "222595483515443d8b0a5410ba2f82b76b80d54fed49f1fed03af7835c4db1f9"
     },
     {
       "id": "recipe-image-prompt-packs",
@@ -1234,7 +1234,7 @@
     {
       "id": "recipe-image-prompt-packs-cronsole",
       "name": "AI Recipe: Image Prompt Pack (Cronsole)",
-      "description": "Claude writes a themed pack of 5–8 reusable, copy-ready image prompts — negative prompts, aspect ratios, style tags, use cases — and every prompt gets a rendered example image. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes a themed pack of 5–8 reusable, copy-ready image prompts — negative prompts, aspect ratios, style tags, use cases — and every prompt gets a rendered example image. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1251,7 +1251,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-image-prompt-packs-cronsole.json",
-      "sha256": "005f4e1c3ffdc2ef49c9c0f3fbba278858d3c0ec2bca81a37c4be1bf7e9b2b5b"
+      "sha256": "48acb010a39a49e1e33571b75229ab52c8fdc25a5b26d39581415ce30f2fe10e"
     },
     {
       "id": "recipe-mobile-game",
@@ -1281,7 +1281,7 @@
     {
       "id": "recipe-mobile-game-cronsole",
       "name": "AI Recipe: Mobile Game (Cronsole)",
-      "description": "Claude designs and builds a portrait, touch-first phone game as one HTML file inside an on-screen phone frame, in a rotating genre — syntax-checked before publishing — with a design brief and key art. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude designs and builds a portrait, touch-first phone game as one HTML file inside an on-screen phone frame, in a rotating genre — syntax-checked before publishing — with a design brief and key art. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1299,7 +1299,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-mobile-game-cronsole.json",
-      "sha256": "e0f8b61ad0fc681d79a5994a07d1407d88e320a5e4676dbabc3b2c7844f02bbc"
+      "sha256": "8c2f406c4c076405bf348a66344fffcc1ddf503a806f97b4d7db30dc619a68a8"
     },
     {
       "id": "recipe-model-benchmark-watch",
@@ -1329,7 +1329,7 @@
     {
       "id": "recipe-model-benchmark-watch-cronsole",
       "name": "AI Recipe: Model Benchmark Watch (Cronsole)",
-      "description": "Claude researches the week's AI model releases, commercial and open-weight, and writes a briefing with a sourced head-to-head benchmark table of the current frontier, leading with what changed since the previous edition. Every number traces to a cited source. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches the week's AI model releases, commercial and open-weight, and writes a briefing with a sourced head-to-head benchmark table of the current frontier, leading with what changed since the previous edition. Every number traces to a cited source. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1347,7 +1347,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-model-benchmark-watch-cronsole.json",
-      "sha256": "26d02a983b3069cf8e2b0c9f20b3ec9d09df22b5581dda79aefed4409c193845"
+      "sha256": "ea907c9f44b7a7db66f5b8e6958dea1d3519b38ee28589fb831120493cebbbaa"
     },
     {
       "id": "recipe-news-collage",
@@ -1376,7 +1376,7 @@
     {
       "id": "recipe-news-collage-cronsole",
       "name": "AI Recipe: News Collage (Cronsole)",
-      "description": "Claude researches the major U.S. news stories of a day, a week or a month (rotating) and writes the image prompt; the runner renders one cartoon-editorial image — a six-panel grid for a day or month, a single newsroom scene for a week — with short in-world captions and no likeness of any real person. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches the major U.S. news stories of a day, a week or a month (rotating) and writes the image prompt; the runner renders one cartoon-editorial image — a six-panel grid for a day or month, a single newsroom scene for a week — with short in-world captions and no likeness of any real person. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1393,7 +1393,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-news-collage-cronsole.json",
-      "sha256": "3da77c82d4b99f61d8ecd6c209faede7d4b26391c27da6cb47b630c048ac717f"
+      "sha256": "8e425c629ff28ce9d4c579e4b13600c637634b491c7b4e270cf83dd0b8dade0f"
     },
     {
       "id": "recipe-news-digest",
@@ -1423,7 +1423,7 @@
     {
       "id": "recipe-news-digest-cronsole",
       "name": "AI Recipe: News Digest (Cronsole)",
-      "description": "Claude writes a briefing on one of ten topics (AI, science and space, world, tech policy, energy, gaming, media, emerging technology, cybersecurity, IAM and security) from that topic's own RSS feeds: top stories, themed sections, a watchlist and every source. The runner fetches the feeds and rotates topics; the agent only writes what the feeds carried. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes a briefing on one of ten topics (AI, science and space, world, tech policy, energy, gaming, media, emerging technology, cybersecurity, IAM and security) from that topic's own RSS feeds: top stories, themed sections, a watchlist and every source. The runner fetches the feeds and rotates topics; the agent only writes what the feeds carried. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1441,7 +1441,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-news-digest-cronsole.json",
-      "sha256": "b9ac419e156a3e0a6e3bd7c34d33df3a60502ef815f3f964a090675f7c6c863f"
+      "sha256": "592602354b55650894e629070485a1856a2d97dd710c4f6768eee9fee3d18ce2"
     },
     {
       "id": "recipe-oss-spotlight",
@@ -1472,7 +1472,7 @@
     {
       "id": "recipe-oss-spotlight-cronsole",
       "name": "AI Recipe: Open-Source Spotlight (Cronsole)",
-      "description": "Pulls seven open-source news feeds, then Claude writes a six-section editorial read on the period — releases, community news, hidden gems — graded by significance. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Pulls seven open-source news feeds, then Claude writes a six-section editorial read on the period — releases, community news, hidden gems — graded by significance. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1491,7 +1491,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-oss-spotlight-cronsole.json",
-      "sha256": "0b4c2012905dbe4e20b2a305d4a1e7aaf3ae1d0c5bce219f3feab839f79eb724"
+      "sha256": "5cf41d5e652d33083932e7022c3ff439c531076551319c1824833d9cce431c50"
     },
     {
       "id": "recipe-pc-game-concept",
@@ -1521,7 +1521,7 @@
     {
       "id": "recipe-pc-game-concept-cronsole",
       "name": "AI Recipe: PC Game Concept (Cronsole)",
-      "description": "Claude researches a rotating genre and writes an original PC game concept — a design brief with a buildable core loop and 6-week prototype plan, a one-page pitch, sources and key art. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a rotating genre and writes an original PC game concept — a design brief with a buildable core loop and 6-week prototype plan, a one-page pitch, sources and key art. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1539,7 +1539,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-pc-game-concept-cronsole.json",
-      "sha256": "3712922ec4f0bd2cfc6ad0725926e4e14c2ae615005b1296ca3ffb5667d7c522"
+      "sha256": "1f599742f707436a914d1cfd34dc30d8df4649ac495971be211ddb2071220138"
     },
     {
       "id": "recipe-podcast-episode",
@@ -1569,7 +1569,7 @@
     {
       "id": "recipe-podcast-episode-cronsole",
       "name": "AI Recipe: Podcast Episode (Cronsole)",
-      "description": "Renders the oldest unrendered podcast script to an episode: Claude casts a preset voice per speaker and writes show notes, then every line is spoken with Gemini or ElevenLabs text-to-speech. Exits cleanly when there's nothing to render. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: ELEVENLABS_API_KEY, GEMINI_API_KEY.",
+      "description": "Renders the oldest unrendered podcast script to an episode: Claude casts a preset voice per speaker and writes show notes, then every line is spoken with Gemini or ElevenLabs text-to-speech. Exits cleanly when there's nothing to render. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: ELEVENLABS_API_KEY, GEMINI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1587,7 +1587,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-podcast-episode-cronsole.json",
-      "sha256": "b807094040bb557bab6bd920c5b45e0a230d44bda878d2a873a0608f4e59d057"
+      "sha256": "918b04f2c0a383b4c05ef3ca13124e7fa650eea2ac1bc4a7f1e452417172cd78"
     },
     {
       "id": "recipe-podcast-script-generator",
@@ -1616,7 +1616,7 @@
     {
       "id": "recipe-podcast-script-generator-cronsole",
       "name": "AI Recipe: Podcast Script (Cronsole)",
-      "description": "Claude writes a 1,500–3,000-word AI-vs-AI debate podcast episode as a speaker-labelled transcript, with a fictional cast (or your own recurring cast cards) and an optional topic queue, plus a square cover. Pair it with the Podcast Episode recipe. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes a 1,500–3,000-word AI-vs-AI debate podcast episode as a speaker-labelled transcript, with a fictional cast (or your own recurring cast cards) and an optional topic queue, plus a square cover. Pair it with the Podcast Episode recipe. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1633,7 +1633,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-podcast-script-generator-cronsole.json",
-      "sha256": "93ef76ef164b224f21b9dd4d2c0c1c00cf5523e444eb62a834a402ca4a851831"
+      "sha256": "17b3fd8bfae5e024d8fd2b8ed6ef5815ccb263bab967e101a1a5cc32bfb89eba"
     },
     {
       "id": "recipe-poster",
@@ -1663,7 +1663,7 @@
     {
       "id": "recipe-poster-cronsole",
       "name": "AI Recipe: Poster (Cronsole)",
-      "description": "Claude designs a vertical poster on the next least-used of 200 themes — art movements, nature, science, space, myth, architecture — and the runner renders it at 2:3. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude designs a vertical poster on the next least-used of 200 themes — art movements, nature, science, space, myth, architecture — and the runner renders it at 2:3. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1681,7 +1681,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-poster-cronsole.json",
-      "sha256": "2b89dc680920ba9c75920917fc1f8196ecb35e6c16572b396917321b1431891a"
+      "sha256": "68a7054ccff9739a347f036ce6580b444f84469cd83e01ce3915fb0d0796be67"
     },
     {
       "id": "recipe-pr-review",
@@ -1711,7 +1711,7 @@
     {
       "id": "recipe-pr-review-cronsole",
       "name": "AI Recipe: PR Review (Cronsole)",
-      "description": "Claude reviews every open pull request in one GitHub repo against a fixed set of gates (red or pending checks, conflicts, secrets, infra files, destructive migrations, unrelated changes, human markers) and writes a verdict per PR. Report mode is read-only; comment mode posts one comment per PR; merge mode squash-merges the ones that pass and holds the rest. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Needs the GitHub CLI (gh) on the machine Cronsole runs on, logged in to an account that can read the repo, and write to it for comment or merge mode. Starts in report mode.",
+      "description": "Claude reviews every open pull request in one GitHub repo against a fixed set of gates (red or pending checks, conflicts, secrets, infra files, destructive migrations, unrelated changes, human markers) and writes a verdict per PR. Report mode is read-only; comment mode posts one comment per PR; merge mode squash-merges the ones that pass and holds the rest. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Needs the GitHub CLI (gh) on the machine Cronsole runs on, logged in to an account that can read the repo, and write to it for comment or merge mode. Starts in report mode.",
       "category": "dev-workflow",
       "tags": [
         "ai",
@@ -1729,7 +1729,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-pr-review-cronsole.json",
-      "sha256": "c1133fe91d3440e94428ae1373e2a907ebad0b763f4fe43a5857fadfbdced28b"
+      "sha256": "652af876e80f10267f7ae74806dd12df0138e478336757cd3c922c24a2b6c67e"
     },
     {
       "id": "recipe-recipes-update",
@@ -1779,7 +1779,7 @@
     {
       "id": "recipe-regional-recipe-cronsole",
       "name": "AI Recipe: Regional Recipe (Cronsole)",
-      "description": "Claude adds one authentic dish to a regional recipe library, always filling the region with the fewest recipes. Food-safety gated, with a cover and a Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude adds one authentic dish to a regional recipe library, always filling the region with the fewest recipes. Food-safety gated, with a cover and a Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1796,7 +1796,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-regional-recipe-cronsole.json",
-      "sha256": "90941e33645c357522ef165d64e661ce5206cdf88a094000325bc69bd3f3e266"
+      "sha256": "b6c992acd13f7d67f45c16fb8bc40ed6e8eacc47da08e527d8126041edec37ee"
     },
     {
       "id": "recipe-satirical-news",
@@ -1826,7 +1826,7 @@
     {
       "id": "recipe-satirical-news-cronsole",
       "name": "AI Recipe: Satirical News (Cronsole)",
-      "description": "Claude writes one deadpan, Onion-style article under the masthead The Overcorrect, rotating across twelve beats and optionally anchored on a real current story, with a metadata sidecar and, when an image key is set, a cover, a square thumbnail and two in-article illustrations. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes one deadpan, Onion-style article under the masthead The Overcorrect, rotating across twelve beats and optionally anchored on a real current story, with a metadata sidecar and, when an image key is set, a cover, a square thumbnail and two in-article illustrations. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1844,7 +1844,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-satirical-news-cronsole.json",
-      "sha256": "bbc81145756ce1a24e99b6704151f39aa968ea19350fc01dbdec30db929f7f67"
+      "sha256": "845508093d3107d8301da3d0636f58b1b785a8055ef25b60ee3db4038ea637a5"
     },
     {
       "id": "recipe-security-toolkit",
@@ -1875,7 +1875,7 @@
     {
       "id": "recipe-security-toolkit-cronsole",
       "name": "AI Recipe: Security Toolkit (Cronsole)",
-      "description": "Claude researches 24+ security tools across identity, detection, recon, AppSec, cloud and labs, with licences stated. Tools, never targets. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches 24+ security tools across identity, detection, recon, AppSec, cloud and labs, with licences stated. Tools, never targets. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1894,7 +1894,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-security-toolkit-cronsole.json",
-      "sha256": "11851c0f59ff23b966cd163bbb8bcd507f38be5796441badb63fff15d5e354d6"
+      "sha256": "6e225fc4046f95a5ec9a51e8251569b2096cb6ee41561a916799fc7dbdecfe14"
     },
     {
       "id": "recipe-serialized-novella",
@@ -1924,7 +1924,7 @@
     {
       "id": "recipe-serialized-novella-cronsole",
       "name": "AI Recipe: Serialized Novella (Cronsole)",
-      "description": "Claude writes the next chapter of an ongoing novel against its story bible — inventing the bible on the first run — keeping continuity through a rolling synopsis and the latest chapters, with a chapter illustration. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes the next chapter of an ongoing novel against its story bible — inventing the bible on the first run — keeping continuity through a rolling synopsis and the latest chapters, with a chapter illustration. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1942,7 +1942,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-serialized-novella-cronsole.json",
-      "sha256": "f08d5ee40e176f5a434c603670563aa142cc5ede02c942360bcba4510ff332b9"
+      "sha256": "7a00ab582a3860363bcb62731878f39a30658f6ffa7321277e19c2282fbb4b48"
     },
     {
       "id": "recipe-short-story",
@@ -1971,7 +1971,7 @@
     {
       "id": "recipe-short-story-cronsole",
       "name": "AI Recipe: Short Story (Cronsole)",
-      "description": "Claude writes a complete 2,000–4,000-word short story in a rotating genre, avoiding every premise already written, with a portrait cover illustration. Optional idea queue via story-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes a complete 2,000–4,000-word short story in a rotating genre, avoiding every premise already written, with a portrait cover illustration. Optional idea queue via story-ideas.md. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -1988,7 +1988,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-short-story-cronsole.json",
-      "sha256": "c0fa4eaeb8b6cc4518dfc2a2ab1c30013d61fa1d3d71f2bc45f689dcfa5f37d2"
+      "sha256": "a59f59a234364f9fec66c43d94b4e61d5d3f1ee2f91c77bee60a01dcb82cf2bd"
     },
     {
       "id": "recipe-signal-sources",
@@ -2019,7 +2019,7 @@
     {
       "id": "recipe-signal-sources-cronsole",
       "name": "AI Recipe: Signal Sources (Cronsole)",
-      "description": "Claude adds 12+ blogs, newsletters, changelogs and channels worth following to a cumulative reading list, each with a verified feed. Regenerates an all-time bookmarks file and an OPML bundle. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude adds 12+ blogs, newsletters, changelogs and channels worth following to a cumulative reading list, each with a verified feed. Regenerates an all-time bookmarks file and an OPML bundle. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2038,7 +2038,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-signal-sources-cronsole.json",
-      "sha256": "ff415da8b55daaf4d6fc632c11c083029d1f98d81a5500873ca26ab2cb905b80"
+      "sha256": "58695fce683af1ddc58b939de488dfe5bf37ce071f7495d2ca9db420ed2fd7f6"
     },
     {
       "id": "recipe-song-generator",
@@ -2068,7 +2068,7 @@
     {
       "id": "recipe-song-generator-cronsole",
       "name": "AI Recipe: Song (Cronsole)",
-      "description": "Claude writes an original song in the type you choose — news song, rock, country, rap, psychedelic, folk, jazz and more, most with a comedy twin — as lyrics plus an ElevenLabs composition plan, then the runner renders the MP3 and a square cover. Needs ELEVENLABS_API_KEY; each run spends music credits. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Required task secret: ELEVENLABS_API_KEY. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude writes an original song in the type you choose — news song, rock, country, rap, psychedelic, folk, jazz and more, most with a comedy twin — as lyrics plus an ElevenLabs composition plan, then the runner renders the MP3 and a square cover. Needs ELEVENLABS_API_KEY; each run spends music credits. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Required task secret: ELEVENLABS_API_KEY. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2086,7 +2086,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-song-generator-cronsole.json",
-      "sha256": "3bea291d4e192b0ca3435b77764ef20b8bdb420a105d1f788f947b09c0c8d1ab"
+      "sha256": "a5d231bff1fe8ea37da0fcf6fa40063132008311b8afeeaa64832ae4b6e30734"
     },
     {
       "id": "recipe-top-10-github-repos",
@@ -2117,7 +2117,7 @@
     {
       "id": "recipe-top-10-github-repos-cronsole",
       "name": "AI Recipe: Top 10 GitHub Repos (Cronsole)",
-      "description": "Fetches GitHub Trending's weekly feeds, then Claude ranks the ten strongest AI and developer-tooling repos with what is driving each. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Fetches GitHub Trending's weekly feeds, then Claude ranks the ten strongest AI and developer-tooling repos with what is driving each. Exports browser-importable bookmarks. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2136,7 +2136,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-top-10-github-repos-cronsole.json",
-      "sha256": "c592a48c02e5e7b5f218a1c144c15c16170fdb6889349879b77fa4b6cc18ed1f"
+      "sha256": "04211c25670db7f5827f439da9beafe69111d40565bbd752a045c7349f22c1db"
     },
     {
       "id": "recipe-trending-movers",
@@ -2167,7 +2167,7 @@
     {
       "id": "recipe-trending-movers-cronsole",
       "name": "AI Recipe: Trending Movers (Cronsole)",
-      "description": "Scrapes GitHub's weekly trending pages for stars gained, then Claude writes a star-velocity leaderboard in the measured order. Published figures are checked against the measurements. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Scrapes GitHub's weekly trending pages for stars gained, then Claude writes a star-velocity leaderboard in the measured order. Published figures are checked against the measurements. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2186,7 +2186,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-trending-movers-cronsole.json",
-      "sha256": "ecf6d25d3b55cc3f7a657d64bb021f864f4db295520c97d1df0d241cd9f80ea9"
+      "sha256": "a03bd2e22db7069ffc547a40dad4f03826b5400ab89465f5581cd550127aa2eb"
     },
     {
       "id": "recipe-viewer-rebuild",
@@ -2237,7 +2237,7 @@
     {
       "id": "recipe-viral-recipe-cronsole",
       "name": "AI Recipe: Viral Recipe (Cronsole)",
-      "description": "Claude finds the recipe currently blowing up on TikTok, Instagram, YouTube, Reddit or Facebook, recreates it as a cookable recipe that credits the originating creator and explains why it went viral, gated by a food-safety scanner, plus a cover and a self-contained Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude finds the recipe currently blowing up on TikTok, Instagram, YouTube, Reddit or Facebook, recreates it as a cookable recipe that credits the originating creator and explains why it went viral, gated by a food-safety scanner, plus a cover and a self-contained Cook's Card page. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2255,7 +2255,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-viral-recipe-cronsole.json",
-      "sha256": "655ca8bc4525d84d1cf64b7011e6ef340058af7747a5d6b78cafa31aaae85327"
+      "sha256": "400937311e2af0f35c58e0c08a39bca56edb23c0fe75a7e0ed28f0f06c77f49d"
     },
     {
       "id": "recipe-voiceover-script-generator",
@@ -2286,7 +2286,7 @@
     {
       "id": "recipe-voiceover-script-generator-cronsole",
       "name": "AI Recipe: Voiceover Script (Cronsole)",
-      "description": "Claude researches a real-world story and writes a 90–180-second narration with direction notes; the runner narrates it with a preset voice and, with ffmpeg, cuts a vertical short from generated scene stills. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: ELEVENLABS_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Claude researches a real-world story and writes a 90–180-second narration with direction notes; the runner narrates it with a preset voice and, with ffmpeg, cuts a vertical short from generated scene stills. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: ELEVENLABS_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2305,7 +2305,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-voiceover-script-generator-cronsole.json",
-      "sha256": "52fdf65ba3fce66bea47b1b5299e27417af30a7c17ca4a454ac563250ccf77f9"
+      "sha256": "774f1de9f8b144ad6e5b38b73c6ded478759540e1dd1b5cf2309ecf0d0cfbb1f"
     },
     {
       "id": "recipe-wallpaper-packs",
@@ -2334,7 +2334,7 @@
     {
       "id": "recipe-wallpaper-packs-cronsole",
       "name": "AI Recipe: Wallpaper Pack (Cronsole)",
-      "description": "Three themed wallpapers from a rotating pool of twelve, each with a random lighting, palette, mood and framing twist, delivered as a matching 16:9 desktop and 9:16 phone pair cropped from one render. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.14 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
+      "description": "Three themed wallpapers from a rotating pool of twelve, each with a random lighting, palette, mood and framing twist, delivered as a matching 16:9 desktop and 9:16 phone pair cropped from one render. Cronsole edition: no clone or .env needed. The first run fetches runtime 0.12.15 (sha256-pinned) into your cache; the agent CLI is swappable. Optional task secrets: GEMINI_API_KEY, OPENAI_API_KEY.",
       "category": "ai-agent",
       "tags": [
         "ai",
@@ -2351,7 +2351,7 @@
         "cronsole-native"
       ],
       "path": "templates/recipe-wallpaper-packs-cronsole.json",
-      "sha256": "799b9dab4a9b9bb29c11e5109c65fd9acbb8480db0d556fec8a9fffab432142f"
+      "sha256": "ddf077475a0e0a068924b3e5c6875f2e28dfa87d242e4a2906da98e46c5ff411"
     }
   ],
   "packs": [
@@ -2460,7 +2460,7 @@
         "recipe-wallpaper-packs-cronsole"
       ],
       "path": "packs/ai-recipes.json",
-      "sha256": "1f196f4333cc44d717d8b481283e10ad4e04166f4daa42afe2a5020aa27621b2"
+      "sha256": "aa678c15a457a6b81636ec2f1428e95d3e001663e4838dacd7f829a7a3b4c43a"
     },
     {
       "id": "ai-recipes-cronsole",
@@ -2517,7 +2517,7 @@
         "recipe-wallpaper-packs-cronsole"
       ],
       "path": "packs/ai-recipes-cronsole.json",
-      "sha256": "9df027aff93b107404d9e0f276c32974d08a33e18a3fd374412c9e1cfeda267e"
+      "sha256": "7312096c088c64084cce7e73f042b0c0c54fe2523302c5349028848d585a7820"
     },
     {
       "id": "ai-recipes-apps-games",
