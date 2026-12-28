@@ -20,5 +20,5 @@
     "fail": {"match": {"type": "error"}, "message": "error.message"}
   },
   "check": {"version": ["--version"], "help": [["run", "--help"]]},
-  "verified": {"version": "2.5.1", "checked": "2026-12-12", "liveRun": false, "smoke": "PONG prompt answered 2026-12-12 on 2.5.1 (the last text event parsed); 1.x last answered 2026-10-17 on 1.19.5"}
+  "verified": {"version": "2.6.7", "checked": "2026-12-27", "liveRun": false, "smoke": "PONG prompt answered 2026-12-27 on 2.6.7 (the last text event parsed); 1.x last answered 2026-10-17 on 1.19.5"}
 }

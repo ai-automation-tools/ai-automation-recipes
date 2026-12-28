@@ -52,6 +52,27 @@ Nothing below blocks go-live.
 
 - [x] **Docs site.** Move the user docs onto `https://ai-automation-recipes.ai-automation-tools.dev/docs/` (`homepage/docs/`), per the org docs-site playbook (`org-docs/Docs/Playbooks/docs-site.md`) and the `docs-site` skill's "Move a repo's docs onto its site": convert the user guides, give the homepage a Docs link and card, delete the repo's copies and point every link at the pages, and add the *Docs site* section with its page map to `AGENTS.md`. Same repo as the homepage: one PR, no site pair. Done when `https://ai-automation-recipes.ai-automation-tools.dev/docs/` answers 200 and lists every guide, `grep` finds no link to a deleted guide in either repo, and the PR body has its `Docs site:` line. — done 2026-12-08: `adding-a-recipe.html` and an intro page in `homepage/docs/`, homepage Docs link and card, `AGENTS.md` *Docs site*, every link repointed; live check after merge
 
+### ⏰ Dated breakages (work these before the security items)
+
+Speech stops on 2027-01-30 and song `sections` plans on 2027-01-31.
+
+- [ ] Move the Gemini model defaults off models Google has retired or restricted. Image:
+      `gemini-3.1-flash-image` in `core/images/__init__.py` is deprecated; the replacement is
+      `gemini-nano-banana-2.1`. Speech: `gemini-2.5-flash-preview-tts` in `core/audio/__init__.py`
+      is limited to accounts that already used it and **shuts down on 2027-01-30**
+      (<https://ai.google.dev/gemini-api/docs/deprecations>); the replacements are `gemini-3.8-flash-tts` and
+      `gemini-3.8-flash-lite-tts` (<https://ai.google.dev/gemini-api/docs/changelog>, 2026-09-18 and
+      2026-10-06). The deprecations page names `gemini-nano-banana-3` as the image model's
+      replacement while the changelog names `2.1`: pick one. Also update `.env.example`, `docs/ARCHITECTURE.md` and the `image-prompt-craft`
+      engine notes. Done when one real image call and one real speech call succeed on the new defaults
+- [ ] Move the song composition off ElevenLabs `music_v1` before it is removed on 2027-01-31
+      (`eleven_text_to_sound_v2` follows on 2027-03-01; the code does not use it). `core/audio/__init__.py`
+      defaults to `music_v1` whenever a plan has `sections`, and `recipes/song-generator/prompt.md`
+      and its `briefs/` write `sections` plans. Switch the prompt and briefs to the v2 `chunks` shape
+      and default `ELEVENLABS_MUSIC_MODEL` to `music_v2_5`, after reading the v2.5 composition-plan
+      docs for what `chunks` takes (<https://elevenlabs.io/docs/overview/models#deprecated-models>).
+      Done when one real song-generator run on the new default produces an mp3
+
 ### 🛡️ Security hardening (code audit, 2026-12-03; work these first)
 
 Found in the owner's own static code audit. Each item is the fix and the test that proves it;
@@ -180,7 +201,9 @@ run takes at most two of those recipes. `pr-review` runs only in `report` mode a
 - [ ] `kimi` passes the prompt as an argument, and Windows caps a command line at 32,767
       characters: `news-digest` (~82k), `finance-digest` (~55k) and `oss-spotlight` (~36k) can't
       start. Move it to `prompt: "file"` with a `-p` that points at the file, as the `agy` profile
-      does, and prove it on `news-digest`
+      does, and prove it on `news-digest`. Kimi Code 2.11 added `kimi -p --stdin` and
+      `kimi -p --file <path>` (<https://github.com/MoonshotAI/kimi-code/releases>, PR 6495), which
+      is simpler than a pointer prompt; it needs 2.11 or newer installed (`check_clis.py kimi`)
 - [ ] Map recipe tool names to per-CLI permission rules where a CLI has them (Grok's `--allow`),
       so more profiles can be `allowlist` instead of `advisory`
 - [ ] Keep the importer's own Claude Code setup out of a recipe run. Claude Code's headless docs
@@ -306,20 +329,6 @@ item saying why. A run works through one CLI's cells in matrix order and notes i
       `config.toml` under a per-run `CODEX_HOME`, and move the profile to it. Done when
       `python scripts/check_clis.py codex` passes and a Codex recipe run on Windows still runs shell
       commands with network access
-- [ ] Move the Gemini model defaults off models Google has retired or restricted. Image:
-      `gemini-3.1-flash-image` in `core/images/__init__.py` is deprecated; the replacement is
-      `gemini-nano-banana-2.1`. Speech: `gemini-2.5-flash-preview-tts` in `core/audio/__init__.py`
-      is limited to accounts that already used it; the replacements are `gemini-3.8-flash-tts` and
-      `gemini-3.8-flash-lite-tts` (<https://ai.google.dev/gemini-api/docs/changelog>, 2026-09-18 and
-      2026-10-06). Also update `.env.example`, `docs/ARCHITECTURE.md` and the `image-prompt-craft`
-      engine notes. Done when one real image call and one real speech call succeed on the new defaults
-- [ ] Move the song composition off ElevenLabs `music_v1` before it is removed on 2027-01-31
-      (`eleven_text_to_sound_v2` follows on 2027-03-01; the code does not use it). `core/audio/__init__.py`
-      defaults to `music_v1` whenever a plan has `sections`, and `recipes/song-generator/prompt.md`
-      and its `briefs/` write `sections` plans. Switch the prompt and briefs to the v2 `chunks` shape
-      and default `ELEVENLABS_MUSIC_MODEL` to `music_v2_5`, after reading the v2.5 composition-plan
-      docs for what `chunks` takes (<https://elevenlabs.io/docs/overview/models#deprecated-models>).
-      Done when one real song-generator run on the new default produces an mp3
 - [ ] Python 3.10 reached end of life on 2026-10-01 (<https://devguide.python.org/versions/>). Raise
       the floor to 3.11 in `AGENTS.md`, the docs, CI and the Cronsole edition's interpreter notes.
       Done when CI runs 3.11 and newer only and the tests pass
