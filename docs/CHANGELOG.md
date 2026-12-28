@@ -14,6 +14,11 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-28
+
+**Changed**
+- *Diagram:* re-pinned the recipe run map and moved its `core/engines/cli.py` line ranges; the engine run node now also cites `agent_env`.
+
 ## Unreleased — 2026-12-16
 
 **Security**
