@@ -40,7 +40,7 @@ live for everyone within a day of the merge, before any release.
 |:---|:---|:---|:---|:---|
 | **Gemini image + TTS** | `google-genai` SDK; image model `gemini-3.1-flash-image` (**deprecated 2026-10-06**, replacement `gemini-nano-banana-2.1`); TTS model `gemini-2.5-flash-preview-tts` (**limited to prior users since 2026-09-18, shut down 2027-01-30**); preset TTS voices | `core/images/`, `core/audio/` | ai.google.dev/gemini-api/docs/changelog; ai.google.dev/gemini-api/docs/deprecations | 2026-12-27 |
 | **OpenAI images** | `openai` SDK image generation as the fallback cover engine; model `gpt-image-1` (**shut down 2026-10-23**, replacement `gpt-image-2.5-sunburst` or `gpt-image-2.5-flare`) | `core/images/` | developers.openai.com/api/docs/changelog; developers.openai.com/api/docs/deprecations | 2026-12-27 |
-| **ElevenLabs music + speech** | Music v2.5 and TTS endpoints; `music_v1` (still the default for `sections` plans) is removed **2027-01-31** | `core/audio/` | elevenlabs.io/docs/changelog | 2026-12-27 |
+| **ElevenLabs music + speech** | Music v2.5 (`chunks` plans) and TTS endpoints; `music_v1` (no longer used) is removed **2027-01-31** | `core/audio/` | elevenlabs.io/docs/changelog | 2026-12-27 |
 
 ## Platform
 

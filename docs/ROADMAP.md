@@ -56,7 +56,7 @@ Nothing below blocks go-live.
 
 Speech stops on 2027-01-30 and song `sections` plans on 2027-01-31.
 
-- [ ] Move the Gemini model defaults off models Google has retired or restricted. Image:
+- [!] Move the Gemini model defaults off models Google has retired or restricted. Image:
       `gemini-3.1-flash-image` in `core/images/__init__.py` is deprecated; the replacement is
       `gemini-nano-banana-2.1`. Speech: `gemini-2.5-flash-preview-tts` in `core/audio/__init__.py`
       is limited to accounts that already used it and **shuts down on 2027-01-30**
@@ -64,14 +64,18 @@ Speech stops on 2027-01-30 and song `sections` plans on 2027-01-31.
       `gemini-3.8-flash-lite-tts` (<https://ai.google.dev/gemini-api/docs/changelog>, 2026-09-18 and
       2026-10-06). The deprecations page names `gemini-nano-banana-3` as the image model's
       replacement while the changelog names `2.1`: pick one. Also update `.env.example`, `docs/ARCHITECTURE.md` and the `image-prompt-craft`
-      engine notes. Done when one real image call and one real speech call succeed on the new defaults
-- [ ] Move the song composition off ElevenLabs `music_v1` before it is removed on 2027-01-31
+      engine notes. Done when one real image call and one real speech call succeed on the new defaults — blocked
+      2026-12-30: `GEMINI_API_KEY` is no longer set on the maintainer's machine, so neither call can run;
+      see [open questions](OPEN-QUESTIONS.md)
+- [x] Move the song composition off ElevenLabs `music_v1` before it is removed on 2027-01-31
       (`eleven_text_to_sound_v2` follows on 2027-03-01; the code does not use it). `core/audio/__init__.py`
       defaults to `music_v1` whenever a plan has `sections`, and `recipes/song-generator/prompt.md`
       and its `briefs/` write `sections` plans. Switch the prompt and briefs to the v2 `chunks` shape
       and default `ELEVENLABS_MUSIC_MODEL` to `music_v2_5`, after reading the v2.5 composition-plan
       docs for what `chunks` takes (<https://elevenlabs.io/docs/overview/models#deprecated-models>).
-      Done when one real song-generator run on the new default produces an mp3
+      Done when one real song-generator run on the new default produces an mp3 — done 2026-12-30: the
+      prompt, briefs and checks already used `chunks`, so only the `sections` / `music_v1` path in
+      `core/audio` was left and is gone; a `folk` run rendered its MP3 on `music_v2_5`. Bundle 0.12.17
 
 ### 🛡️ Security hardening (code audit, 2026-12-03; work these first)
 

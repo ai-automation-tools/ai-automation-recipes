@@ -191,16 +191,16 @@ def speech(lines: list[Line], out: Path, engine: str = "auto", voices: dict[str,
 
 
 def music(plan: dict, out: Path) -> Path:
-    """Compose a song from an ElevenLabs composition plan (v1 `sections` or v2 `chunks`)."""
+    """Compose a song from an ElevenLabs composition plan (`chunks`, the music_v2 shape)."""
     if not music_available():
         raise AudioError("ELEVENLABS_API_KEY is not set")
-    parts = plan.get("sections") or plan.get("chunks")
+    parts = plan.get("chunks")
     if not isinstance(parts, list) or not parts:
-        raise AudioError("composition plan needs a non-empty `sections` (v1) or `chunks` (v2) list")
+        raise AudioError("composition plan needs a non-empty `chunks` list (v1 `sections` plans are not supported)")
     total = sum(int(p.get("duration_ms") or p.get("durationMs") or 0) for p in parts)
     if not 3000 <= total <= 600000:
         raise AudioError(f"composition plan totals {total} ms; ElevenLabs accepts 3,000–600,000")
-    model = os.environ.get("ELEVENLABS_MUSIC_MODEL", "music_v1" if "sections" in plan else "music_v2_5")
+    model = os.environ.get("ELEVENLABS_MUSIC_MODEL", "music_v2_5")
     audio = _retry(
         lambda: _elevenlabs_request("/v1/music?output_format=mp3_44100_128",
                                     {"composition_plan": plan, "model_id": model}, "audio/mpeg"),
