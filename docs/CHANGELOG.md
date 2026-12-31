@@ -14,6 +14,13 @@
 Entries that came off the [roadmap](ROADMAP.md) say which phase in italics. Recipe names before
 0.6.0 are the old ones; 0.6.0 lists the renames.
 
+## Unreleased — 2026-12-30
+
+**Removed**
+- *Dated breakages:* v1 `sections` composition plans. ElevenLabs removes `music_v1` on 2027-01-31;
+  songs already used `chunks`, and `ELEVENLABS_MUSIC_MODEL` now defaults to `music_v2_5`. A real
+  `song-generator` run rendered on it. Bundle 0.12.17.
+
 ## Unreleased — 2026-12-28
 
 **Changed**

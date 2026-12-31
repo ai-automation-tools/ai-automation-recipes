@@ -5,7 +5,14 @@ in `- Answer:`; the next run applies it and moves the entry under **Answered**.
 
 ## Open
 
-_None open._
+### Where should the routine get `GEMINI_API_KEY` from now?
+
+- Asked: 2026-12-30 by ai-recipes-roadmap
+- Context: it was a Windows user variable; on 2026-12-30 it is set neither there nor in a `.env` in this
+  clone. Without it the Gemini model-default move cannot be verified, and the TTS default shuts down on
+  **2027-01-30**. Gemini CLI and Antigravity runs need it too. Recommendation: put it in a gitignored
+  `.env` at the root of your clone and say so here (a run works in a worktree, so also say it may read that file).
+- Answer:
 
 ## Answered
 

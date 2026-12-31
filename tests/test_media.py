@@ -190,16 +190,17 @@ class AudioTests(unittest.TestCase):
             sent.update(path=path, body=body)
             return b"ID3fake-mp3"
 
-        plan = {"positive_global_styles": ["folk"], "negative_global_styles": [],
-                "sections": [{"section_name": "Verse", "duration_ms": 20000, "lines": ["la"],
-                              "positive_local_styles": [], "negative_local_styles": []}]}
+        plan = {"chunks": [{"text": "[Verse]\nla", "duration_ms": 20000,
+                            "positive_styles": ["folk"], "negative_styles": []}]}
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(audio, "_elevenlabs_request", fake_request), \
                 mock.patch.dict("os.environ", {"ELEVENLABS_API_KEY": "k"}):
             out = audio.music(plan, Path(tmp) / "song.mp3")
             self.assertEqual(out.read_bytes(), b"ID3fake-mp3")
-            self.assertEqual(sent["body"]["model_id"], "music_v1")
+            self.assertEqual(sent["body"]["model_id"], "music_v2_5")
             with self.assertRaises(audio.AudioError):
-                audio.music({"sections": [{"duration_ms": 100}]}, Path(tmp) / "x.mp3")  # too short
+                audio.music({"sections": [{"duration_ms": 20000}]}, Path(tmp) / "x.mp3")  # v1 shape
+            with self.assertRaises(audio.AudioError):
+                audio.music({"chunks": [{"duration_ms": 100}]}, Path(tmp) / "x.mp3")  # too short
 
 
 @unittest.skipUnless(shutil.which("ffmpeg"), "ffmpeg not installed")
